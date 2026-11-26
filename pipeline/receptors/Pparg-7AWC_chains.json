@@ -1,0 +1,13 @@
+{
+ "A": {
+  "auth_chain": "A",
+  "desc": "Peroxisome proliferator-activated receptor gamma",
+  "organism": [
+   "Homo sapiens"
+  ],
+  "uniprot": [
+   "P37231"
+  ],
+  "main": true
+ }
+}

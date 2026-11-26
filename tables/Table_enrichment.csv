@@ -1,0 +1,4 @@
+gene,scoring,n_active,n_inactive,auc,ci_lo,ci_hi
+Cnr1-5XRA,vina,15,30,0.54,0.359,0.721
+Cnr1-5XRA,vinardo,15,30,0.527,0.341,0.71
+Cnr1-5XRA,heavy_atoms,15,30,0.499,0.302,0.682

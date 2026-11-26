@@ -1,0 +1,20 @@
+{
+ "A": {
+  "auth_chain": "6",
+  "desc": "Mitochondrial complex I, PSST subunit",
+  "organism": [
+   "Ovis aries"
+  ],
+  "uniprot": [],
+  "main": true
+ },
+ "B": {
+  "auth_chain": "4",
+  "desc": "Mitochondrial complex I, 49 kDa subunit",
+  "organism": [
+   "Ovis aries"
+  ],
+  "uniprot": [],
+  "main": false
+ }
+}

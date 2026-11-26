@@ -1,0 +1,13 @@
+{
+ "A": {
+  "auth_chain": "A",
+  "desc": "Cytochrome P450 3A4",
+  "organism": [
+   "Homo sapiens"
+  ],
+  "uniprot": [
+   "P08684"
+  ],
+  "main": true
+ }
+}

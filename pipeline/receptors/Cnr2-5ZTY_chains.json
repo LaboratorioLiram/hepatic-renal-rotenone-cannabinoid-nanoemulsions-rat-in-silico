@@ -1,0 +1,16 @@
+{
+ "A": {
+  "auth_chain": "A",
+  "desc": "G protein coupled receptor,T4 lysozyme,G protein coupled receptor",
+  "organism": [
+   "Homo sapiens",
+   "Tequatrovirus T4",
+   "Homo sapiens"
+  ],
+  "uniprot": [
+   "D9IEF7",
+   "P34972"
+  ],
+  "main": true
+ }
+}

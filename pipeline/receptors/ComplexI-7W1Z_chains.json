@@ -1,0 +1,24 @@
+{
+ "A": {
+  "auth_chain": "Q",
+  "desc": "Complex I-49kD",
+  "organism": [
+   "Sus scrofa"
+  ],
+  "uniprot": [
+   "F1S1A8"
+  ],
+  "main": true
+ },
+ "B": {
+  "auth_chain": "C",
+  "desc": "NADH dehydrogenase [ubiquinone] iron-sulfur protein 7, mitochondrial",
+  "organism": [
+   "Sus scrofa"
+  ],
+  "uniprot": [
+   "A0A8D1TL60"
+  ],
+  "main": false
+ }
+}

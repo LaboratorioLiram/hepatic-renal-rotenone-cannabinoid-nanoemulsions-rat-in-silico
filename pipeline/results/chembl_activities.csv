@@ -1,0 +1,318 @@
+Ligand,ChEMBL_mol,target_chembl,target_name,organism,type,value,units,pchembl
+Rotenone,CHEMBL429023,CHEMBL4499,NADH-ubiquinone oxidoreductase chain 4,Homo sapiens,IC50,3.5,nM,8.46
+Rotenone,CHEMBL429023,CHEMBL614865,Mitochondrial complex I; NADH oxidoreductase,Bos taurus,IC50,5.1,nM,8.29
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,28.8,nM,7.54
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,1.995,nM,8.7
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,5.1,nM,8.29
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,16.0,nM,7.8
+Rotenone,CHEMBL429023,CHEMBL612794,U-937,Homo sapiens,IC50,200.0,nM,6.7
+Rotenone,CHEMBL429023,CHEMBL612794,U-937,Homo sapiens,IC50,70.0,nM,7.16
+Rotenone,CHEMBL429023,CHEMBL3879801,NON-PROTEIN TARGET,,EC50,500.0,nM,6.3
+Rotenone,CHEMBL429023,CHEMBL613135,Caenorhabditis elegans,Caenorhabditis elegans,EC50,2000.0,nM,5.7
+Rotenone,CHEMBL429023,CHEMBL613135,Caenorhabditis elegans,Caenorhabditis elegans,EC50,2000.0,nM,5.7
+Rotenone,CHEMBL429023,CHEMBL612724,Drosophila,Drosophila,EC50,10000.0,nM,5.0
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,16.0,nM,7.8
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,5.1,nM,8.29
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,4.36,nM,8.36
+Rotenone,CHEMBL429023,CHEMBL364,Plasmodium falciparum,Plasmodium falciparum,IC50,10000.0,nM,5.0
+Rotenone,CHEMBL429023,CHEMBL364,Plasmodium falciparum,Plasmodium falciparum,IC50,10000.0,nM,5.0
+Rotenone,CHEMBL429023,CHEMBL364,Plasmodium falciparum,Plasmodium falciparum,IC50,10000.0,nM,5.0
+Rotenone,CHEMBL429023,CHEMBL364,Plasmodium falciparum,Plasmodium falciparum,IC50,10000.0,nM,5.0
+Rotenone,CHEMBL429023,CHEMBL1293235,Prelamin-A/C,Homo sapiens,Potency,891.3,nM,6.05
+Rotenone,CHEMBL429023,CHEMBL1293235,Prelamin-A/C,Homo sapiens,Potency,501.2,nM,6.3
+Rotenone,CHEMBL429023,CHEMBL1293236,ATP-dependent DNA helicase Q1,Homo sapiens,Potency,3162.3,nM,5.5
+Rotenone,CHEMBL429023,CHEMBL3879801,NON-PROTEIN TARGET,,Potency,8912.5,nM,5.05
+Rotenone,CHEMBL429023,CHEMBL1293232,Survival motor neuron protein,Homo sapiens,Potency,63.1,nM,7.2
+Rotenone,CHEMBL429023,CHEMBL1963,Thyrotropin receptor,Homo sapiens,Potency,1258.9,nM,5.9
+Rotenone,CHEMBL429023,CHEMBL2842,Serine/threonine-protein kinase mTOR,Homo sapiens,Potency,46.5,nM,7.33
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,Potency,631.0,nM,6.2
+Rotenone,CHEMBL429023,CHEMBL1075138,Tyrosyl-DNA phosphodiesterase 1,Homo sapiens,Potency,5.0,nM,8.3
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,Potency,5623.4,nM,5.25
+Rotenone,CHEMBL429023,CHEMBL3879801,NON-PROTEIN TARGET,,Potency,8912.5,nM,5.05
+Rotenone,CHEMBL429023,CHEMBL3622,Cytochrome P450 2C19,Homo sapiens,Potency,1000.0,nM,6.0
+Rotenone,CHEMBL429023,CHEMBL1293224,Microtubule-associated protein tau,Homo sapiens,Potency,8912.5,nM,5.05
+Rotenone,CHEMBL429023,CHEMBL1293231,Nuclear receptor ROR-gamma,Mus musculus,Potency,10.0,nM,8.0
+Rotenone,CHEMBL429023,CHEMBL1293298,Peripheral myelin protein 22,Homo sapiens,Potency,47.8,nM,7.32
+Rotenone,CHEMBL429023,CHEMBL1293235,Prelamin-A/C,Homo sapiens,Potency,2818.4,nM,5.55
+Rotenone,CHEMBL429023,CHEMBL2842,Serine/threonine-protein kinase mTOR,Homo sapiens,Potency,58.5,nM,7.23
+Rotenone,CHEMBL429023,CHEMBL1963,Thyrotropin receptor,Homo sapiens,Potency,1258.9,nM,5.9
+Rotenone,CHEMBL429023,CHEMBL4372,Lethal factor,Bacillus anthracis,Potency,6309.6,nM,5.2
+Rotenone,CHEMBL429023,CHEMBL1293231,Nuclear receptor ROR-gamma,Mus musculus,Potency,1258.9,nM,5.9
+Rotenone,CHEMBL429023,CHEMBL1293231,Nuclear receptor ROR-gamma,Mus musculus,Potency,316.2,nM,6.5
+Rotenone,CHEMBL429023,CHEMBL1293278,Geminin,Homo sapiens,Potency,1412.5,nM,5.85
+Rotenone,CHEMBL429023,CHEMBL3622,Cytochrome P450 2C19,Homo sapiens,IC50,3648.6,nM,5.44
+Rotenone,CHEMBL429023,CHEMBL3371,5-hydroxytryptamine receptor 6,Homo sapiens,IC50,870.0,nM,6.06
+Rotenone,CHEMBL429023,CHEMBL3371,5-hydroxytryptamine receptor 6,Homo sapiens,Ki,404.0,nM,6.39
+Rotenone,CHEMBL429023,CHEMBL4497,NADH-ubiquinone oxidoreductase chain 1,Bos taurus,IC50,4.4,nM,8.36
+Rotenone,CHEMBL429023,CHEMBL4497,NADH-ubiquinone oxidoreductase chain 1,Bos taurus,IC50,25.7,nM,7.59
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,5011.87,nM,5.3
+Rotenone,CHEMBL429023,CHEMBL2366457,Cytochrome b-245 light chain,Bos taurus,IC50,0.17,nM,9.77
+Rotenone,CHEMBL429023,CHEMBL384,HT-29,Homo sapiens,IC50,300.0,nM,6.52
+Rotenone,CHEMBL429023,CHEMBL3879801,NON-PROTEIN TARGET,,IC50,700.0,nM,6.16
+Rotenone,CHEMBL429023,CHEMBL614628,Raji,Homo sapiens,IC50,1100.0,nM,5.96
+Rotenone,CHEMBL429023,CHEMBL2366253,697,Homo sapiens,IC50,300.0,nM,6.52
+Rotenone,CHEMBL429023,CHEMBL614628,Raji,Homo sapiens,IC50,4200.0,nM,5.38
+Rotenone,CHEMBL429023,CHEMBL2366253,697,Homo sapiens,IC50,300.0,nM,6.52
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,5.1,nM,8.29
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,2987.5,nM,5.53
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,310.8,nM,6.51
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,253.9,nM,6.59
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,153.2,nM,6.82
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,25.7,nM,7.59
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,311.1,nM,6.51
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,222.9,nM,6.65
+Rotenone,CHEMBL429023,CHEMBL614720,L5178Y,Mus musculus,IC50,300.0,nM,6.52
+Rotenone,CHEMBL429023,CHEMBL6020,Bile salt export pump,Homo sapiens,IC50,8000.0,nM,5.1
+Rotenone,CHEMBL429023,CHEMBL395,HepG2,Homo sapiens,IC50,1520.0,nM,5.82
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,6.9,nM,8.16
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,100.0,nM,7.0
+Rotenone,CHEMBL429023,CHEMBL612545,Unchecked,,IC50,19.3,nM,7.71
+Rotenone,CHEMBL429023,CHEMBL612267,L929,Mus musculus,IC50,16.1,nM,7.79
+Rotenone,CHEMBL429023,CHEMBL1978,Aromatase,Homo sapiens,Ki,300.0,nM,6.52
+CBD,CHEMBL190461,CHEMBL3571,Cannabinoid receptor 1,Rattus norvegicus,Ki,1265.0,nM,5.9
+CBD,CHEMBL190461,CHEMBL5373,Cannabinoid receptor 2,Mus musculus,Ki,230.0,nM,6.64
+CBD,CHEMBL190461,CHEMBL5160,Transient receptor potential cation channel subfamily A member 1,Rattus norvegicus,EC50,96.0,nM,7.02
+CBD,CHEMBL190461,CHEMBL1075322,G-protein coupled receptor 55,Homo sapiens,EC50,445.0,nM,6.35
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,10000.0,nM,5.0
+CBD,CHEMBL190461,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,2400.0,nM,5.62
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,2860.0,nM,5.54
+CBD,CHEMBL190461,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,4350.0,nM,5.36
+CBD,CHEMBL190461,CHEMBL613710,Neutrophil,,IC50,0.45,nM,9.35
+CBD,CHEMBL190461,CHEMBL612545,Unchecked,,EC50,3700.0,nM,5.43
+CBD,CHEMBL190461,CHEMBL3762,Voltage-dependent L-type calcium channel subunit alpha-1C,Rattus norvegicus,IC50,100.0,nM,7.0
+CBD,CHEMBL190461,CHEMBL3879801,NON-PROTEIN TARGET,,EC50,1000.0,nM,6.0
+CBD,CHEMBL190461,CHEMBL3879801,NON-PROTEIN TARGET,,EC50,3000.0,nM,5.52
+CBD,CHEMBL190461,CHEMBL3879801,NON-PROTEIN TARGET,,EC50,2000.0,nM,5.7
+CBD,CHEMBL190461,CHEMBL3879801,NON-PROTEIN TARGET,,EC50,4000.0,nM,5.4
+CBD,CHEMBL190461,CHEMBL2231,Cytochrome P450 1A1,Homo sapiens,Ki,150.0,nM,6.82
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,372.0,nM,6.43
+CBD,CHEMBL190461,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,1459.0,nM,5.84
+CBD,CHEMBL190461,CHEMBL5011,Transient receptor potential cation channel subfamily M member 8,Rattus norvegicus,IC50,2800.0,nM,5.55
+CBD,CHEMBL190461,CHEMBL5160,Transient receptor potential cation channel subfamily A member 1,Rattus norvegicus,IC50,450.0,nM,6.35
+CBD,CHEMBL190461,CHEMBL5160,Transient receptor potential cation channel subfamily A member 1,Rattus norvegicus,EC50,480.0,nM,6.32
+CBD,CHEMBL190461,CHEMBL2775,Transient receptor potential cation channel subfamily V member 4,Rattus norvegicus,IC50,5900.0,nM,5.23
+CBD,CHEMBL190461,CHEMBL2775,Transient receptor potential cation channel subfamily V member 4,Rattus norvegicus,EC50,900.0,nM,6.05
+CBD,CHEMBL190461,CHEMBL3879847,Heat sensitive channel TRPV3,Rattus norvegicus,IC50,750.0,nM,6.12
+CBD,CHEMBL190461,CHEMBL3879847,Heat sensitive channel TRPV3,Rattus norvegicus,EC50,510.0,nM,6.29
+CBD,CHEMBL190461,CHEMBL2863,Transient receptor potential cation channel subfamily V member 2,Rattus norvegicus,IC50,1100.0,nM,5.96
+CBD,CHEMBL190461,CHEMBL2863,Transient receptor potential cation channel subfamily V member 2,Rattus norvegicus,EC50,1200.0,nM,5.92
+CBD,CHEMBL190461,CHEMBL4794,Transient receptor potential cation channel subfamily V member 1,Homo sapiens,IC50,3700.0,nM,5.43
+CBD,CHEMBL190461,CHEMBL4794,Transient receptor potential cation channel subfamily V member 1,Homo sapiens,EC50,4100.0,nM,5.39
+CBD,CHEMBL190461,CHEMBL214,5-hydroxytryptamine receptor 1A,Homo sapiens,EC50,8000.0,nM,5.1
+CBD,CHEMBL190461,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,4350.0,nM,5.36
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,2860.0,nM,5.54
+CBD,CHEMBL190461,CHEMBL225,5-hydroxytryptamine receptor 2C,Homo sapiens,Ki,1100.0,nM,5.96
+CBD,CHEMBL190461,CHEMBL233,Mu-type opioid receptor,Homo sapiens,Ki,1300.0,nM,5.89
+CBD,CHEMBL190461,CHEMBL237,Kappa-type opioid receptor,Homo sapiens,Ki,2300.0,nM,5.64
+CBD,CHEMBL190461,CHEMBL2056,D(1A) dopamine receptor,Homo sapiens,Ki,2700.0,nM,5.57
+CBD,CHEMBL190461,CHEMBL264,Histamine H3 receptor,Homo sapiens,Ki,3100.0,nM,5.51
+CBD,CHEMBL190461,CHEMBL1942,Alpha-2B adrenergic receptor,Homo sapiens,Ki,3200.0,nM,5.5
+CBD,CHEMBL190461,CHEMBL4105907,Sigma intracellular receptor 2,Homo sapiens,Ki,3400.0,nM,5.47
+CBD,CHEMBL190461,CHEMBL1916,Alpha-2C adrenergic receptor,Homo sapiens,Ki,3700.0,nM,5.43
+CBD,CHEMBL190461,CHEMBL236,Delta-type opioid receptor,Homo sapiens,Ki,6400.0,nM,5.19
+CBD,CHEMBL190461,CHEMBL2231,Cytochrome P450 1A1,Homo sapiens,Ki,160.0,nM,6.8
+CBD,CHEMBL190461,CHEMBL3356,Cytochrome P450 1A2,Homo sapiens,Ki,2690.0,nM,5.57
+CBD,CHEMBL190461,CHEMBL4878,Cytochrome P450 1B1,Homo sapiens,Ki,3630.0,nM,5.44
+CBD,CHEMBL190461,CHEMBL4729,Cytochrome P450 2B6,Homo sapiens,Ki,690.0,nM,6.16
+CBD,CHEMBL190461,CHEMBL3397,Cytochrome P450 2C9,Homo sapiens,Ki,5600.0,nM,5.25
+CBD,CHEMBL190461,CHEMBL3622,Cytochrome P450 2C19,Homo sapiens,Ki,790.0,nM,6.1
+CBD,CHEMBL190461,CHEMBL289,Cytochrome P450 2D6,Homo sapiens,Ki,2420.0,nM,5.62
+CBD,CHEMBL190461,CHEMBL340,Cytochrome P450 3A4,Homo sapiens,Ki,1000.0,nM,6.0
+CBD,CHEMBL190461,CHEMBL3019,Cytochrome P450 3A5,Homo sapiens,Ki,190.0,nM,6.72
+CBD,CHEMBL190461,CHEMBL614781,BV-2,Mus musculus,IC50,8000.0,nM,5.1
+CBD,CHEMBL190461,CHEMBL5763,Cholinesterase,Equus caballus,IC50,670.0,nM,6.17
+CBD,CHEMBL190461,CHEMBL4801,Caspase-1,Homo sapiens,Kd,18.8,nM,7.73
+CBD,CHEMBL190461,CHEMBL364,Plasmodium falciparum,Plasmodium falciparum,IC50,4100.0,nM,5.39
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,50.12,nM,7.3
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,50.12,nM,7.3
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,39.81,nM,7.4
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,25.12,nM,7.6
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,15.85,nM,7.8
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,7.943,nM,8.1
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,39.81,nM,7.4
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,12.59,nM,7.9
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,7.943,nM,8.1
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,12.59,nM,7.9
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,39.81,nM,7.4
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,39.81,nM,7.4
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,12.59,nM,7.9
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,31.62,nM,7.5
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,501.19,nM,6.3
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,630.96,nM,6.2
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,251.19,nM,6.6
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,630.96,nM,6.2
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,398.11,nM,6.4
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,630.96,nM,6.2
+CBD,CHEMBL190461,CHEMBL400,MDA-MB-231,Homo sapiens,IC50,6000.0,nM,5.22
+CBD,CHEMBL190461,CHEMBL612589,4T1,Mus musculus,IC50,1800.0,nM,5.75
+CBD,CHEMBL190461,CHEMBL614058,Caco-2,Homo sapiens,IC50,3730.0,nM,5.43
+CBD,CHEMBL190461,CHEMBL613508,DU-145,Homo sapiens,IC50,5400.0,nM,5.27
+CBD,CHEMBL190461,CHEMBL1075319,Transient receptor potential cation channel subfamily M member 8,Homo sapiens,IC50,60.0,nM,7.22
+CBD,CHEMBL190461,CHEMBL230,Prostaglandin G/H synthase 2,Homo sapiens,AC50,1587.4,nM,5.8
+CBD,CHEMBL190461,CHEMBL4042,Prostaglandin G/H synthase 1,Rattus norvegicus,AC50,771.4,nM,6.11
+CBD,CHEMBL190461,CHEMBL2056,D(1A) dopamine receptor,Homo sapiens,AC50,10000.0,nM,5.0
+CBD,CHEMBL190461,CHEMBL2069,Thromboxane A2 receptor,Homo sapiens,AC50,1300.0,nM,5.89
+CBD,CHEMBL190461,CHEMBL211,Muscarinic acetylcholine receptor M2,Homo sapiens,AC50,8000.0,nM,5.1
+CBD,CHEMBL190461,CHEMBL3401,Nuclear receptor subfamily 1 group I member 2,Homo sapiens,AC50,670.0,nM,6.17
+CBD,CHEMBL190461,CHEMBL224,5-hydroxytryptamine receptor 2A,Homo sapiens,AC50,4700.0,nM,5.33
+CBD,CHEMBL190461,CHEMBL1833,5-hydroxytryptamine receptor 2B,Homo sapiens,AC50,2280.3,nM,5.64
+CBD,CHEMBL190461,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,AC50,1094.1,nM,5.96
+CBD,CHEMBL190461,CHEMBL233,Mu-type opioid receptor,Homo sapiens,IC50,311.0,nM,6.51
+CBD,CHEMBL190461,CHEMBL233,Mu-type opioid receptor,Homo sapiens,IC50,1800.0,nM,5.75
+CBD,CHEMBL190461,CHEMBL614781,BV-2,Mus musculus,IC50,8500.0,nM,5.07
+CBD,CHEMBL190461,CHEMBL613508,DU-145,Homo sapiens,IC50,1500.0,nM,5.82
+CBD,CHEMBL190461,CHEMBL390,PC-3,Homo sapiens,IC50,2900.0,nM,5.54
+CBD,CHEMBL190461,CHEMBL612518,LNCaP,Homo sapiens,IC50,2600.0,nM,5.58
+CBD,CHEMBL190461,CHEMBL4296492,RWPE-1,Homo sapiens,IC50,1100.0,nM,5.96
+CBD,CHEMBL190461,CHEMBL4296487,PWR-1E,Homo sapiens,IC50,900.0,nM,6.05
+CBD,CHEMBL190461,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,151.0,nM,6.82
+CBD,CHEMBL190461,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,EC50,1469.0,nM,5.83
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,4582.0,nM,5.34
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,104.0,nM,6.98
+CBD,CHEMBL190461,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,IC50,3800.0,nM,5.42
+CBD,CHEMBL190461,CHEMBL214,5-hydroxytryptamine receptor 1A,Homo sapiens,EC50,4200.0,nM,5.38
+CBD,CHEMBL190461,CHEMBL5871,Glycine receptor subunit alpha-2,Homo sapiens,IC50,2700.0,nM,5.57
+CBD,CHEMBL190461,CHEMBL1920,Gamma-aminobutyric acid receptor subunit beta-2,Homo sapiens,IC50,130.0,nM,6.89
+CBD,CHEMBL190461,CHEMBL3535,"High affinity cGMP-specific 3',5'-cyclic phosphodiesterase 9A",Homo sapiens,IC50,110.0,nM,6.96
+CBD,CHEMBL190461,CHEMBL4304,Calcium-activated potassium channel subunit alpha-1,Homo sapiens,IC50,280.0,nM,6.55
+CBD,CHEMBL190461,CHEMBL394,HCT-116,Homo sapiens,IC50,9800.0,nM,5.01
+CBD,CHEMBL190461,CHEMBL612545,Unchecked,,IC50,6000.0,nM,5.22
+CBD,CHEMBL190461,CHEMBL613860,AGS,Homo sapiens,IC50,7500.0,nM,5.12
+CBD,CHEMBL190461,CHEMBL392,A549,Homo sapiens,IC50,2800.0,nM,5.55
+CBD,CHEMBL190461,CHEMBL396,NCI-H460,Homo sapiens,IC50,2800.0,nM,5.55
+CBD,CHEMBL190461,CHEMBL614293,EL4,Mus musculus,IC50,7010.0,nM,5.15
+CBD,CHEMBL190461,CHEMBL612545,Unchecked,,IC50,7010.0,nM,5.15
+CBD,CHEMBL190461,CHEMBL614657,C6,Rattus norvegicus,IC50,1200.0,nM,5.92
+CBD,CHEMBL190461,CHEMBL614905,SF-126,Homo sapiens,IC50,1200.0,nM,5.92
+CBD,CHEMBL190461,CHEMBL4630778,T98,Homo sapiens,IC50,1200.0,nM,5.92
+CBD,CHEMBL190461,CHEMBL612545,Unchecked,,IC50,1200.0,nM,5.92
+CBD,CHEMBL190461,CHEMBL612545,Unchecked,,IC50,1200.0,nM,5.92
+CBD,CHEMBL190461,CHEMBL387,MCF7,Homo sapiens,IC50,1300.0,nM,5.89
+CBD,CHEMBL190461,CHEMBL400,MDA-MB-231,Homo sapiens,IC50,1300.0,nM,5.89
+CBD,CHEMBL190461,CHEMBL614361,T47D,Homo sapiens,IC50,1300.0,nM,5.89
+CBD,CHEMBL190461,CHEMBL614632,RBL-2H3,Rattus norvegicus,IC50,6300.0,nM,5.2
+CBD,CHEMBL190461,CHEMBL382,CCRF-CEM,Homo sapiens,IC50,6300.0,nM,5.2
+CBD,CHEMBL190461,CHEMBL383,HL-60,Homo sapiens,IC50,6300.0,nM,5.2
+CBD,CHEMBL190461,CHEMBL613508,DU-145,Homo sapiens,IC50,5060.0,nM,5.3
+CBD,CHEMBL190461,CHEMBL612518,LNCaP,Homo sapiens,IC50,5060.0,nM,5.3
+CBD,CHEMBL190461,CHEMBL612544,SW480,Homo sapiens,IC50,5950.0,nM,5.22
+CBD,CHEMBL190461,CHEMBL614058,Caco-2,Homo sapiens,IC50,5950.0,nM,5.22
+CBD,CHEMBL190461,CHEMBL4794,Transient receptor potential cation channel subfamily V member 1,Homo sapiens,EC50,3200.0,nM,5.5
+CBD,CHEMBL190461,CHEMBL4296,Sodium channel protein type 9 subunit alpha,Homo sapiens,IC50,1820.0,nM,5.74
+CBD,CHEMBL190461,CHEMBL2863,Transient receptor potential cation channel subfamily V member 2,Rattus norvegicus,EC50,1250.0,nM,5.9
+CBD,CHEMBL190461,CHEMBL5160,Transient receptor potential cation channel subfamily A member 1,Rattus norvegicus,EC50,110.0,nM,6.96
+CBD,CHEMBL190461,CHEMBL5011,Transient receptor potential cation channel subfamily M member 8,Rattus norvegicus,IC50,60.0,nM,7.22
+CBD,CHEMBL190461,CHEMBL4794,Transient receptor potential cation channel subfamily V member 1,Homo sapiens,EC50,1000.0,nM,6.0
+CBD,CHEMBL190461,CHEMBL1075322,G-protein coupled receptor 55,Homo sapiens,IC50,445.0,nM,6.35
+CBD,CHEMBL190461,CHEMBL1997,Equilibrative nucleoside transporter 1,Homo sapiens,Ki,250.0,nM,6.6
+CBD,CHEMBL190461,CHEMBL217,D(2) dopamine receptor,Homo sapiens,Ki,0.066,nM,10.18
+CBD,CHEMBL190461,CHEMBL217,D(2) dopamine receptor,Homo sapiens,Ki,2800.0,nM,5.55
+CBD,CHEMBL190461,CHEMBL3037,Cannabinoid receptor 1,Mus musculus,Ki,4400.0,nM,5.36
+CBD,CHEMBL190461,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,2900.0,nM,5.54
+THC,CHEMBL465,CHEMBL3571,Cannabinoid receptor 1,Rattus norvegicus,IC50,5.8,nM,8.24
+THC,CHEMBL465,CHEMBL375,Mus musculus,Mus musculus,IC50,4.0,nM,8.4
+THC,CHEMBL465,CHEMBL2111385,Cannabinoid receptor,Rattus norvegicus,IC50,5.8,nM,8.24
+THC,CHEMBL465,CHEMBL375,Mus musculus,Mus musculus,IC50,4.0,nM,8.4
+THC,CHEMBL465,CHEMBL3571,Cannabinoid receptor 1,Rattus norvegicus,Ki,47.6,nM,7.32
+THC,CHEMBL465,CHEMBL5373,Cannabinoid receptor 2,Mus musculus,Ki,39.3,nM,7.41
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,41.0,nM,7.39
+THC,CHEMBL465,CHEMBL2111385,Cannabinoid receptor,Rattus norvegicus,IC50,218.0,nM,6.66
+THC,CHEMBL465,CHEMBL3037,Cannabinoid receptor 1,Mus musculus,Ki,41.0,nM,7.39
+THC,CHEMBL465,CHEMBL3571,Cannabinoid receptor 1,Rattus norvegicus,Ki,66.5,nM,7.18
+THC,CHEMBL465,CHEMBL3571,Cannabinoid receptor 1,Rattus norvegicus,Ki,80.3,nM,7.09
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,32.2,nM,7.49
+THC,CHEMBL465,CHEMBL3571,Cannabinoid receptor 1,Rattus norvegicus,EC50,11.0,nM,7.96
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,41.0,nM,7.39
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,36.0,nM,7.44
+THC,CHEMBL465,CHEMBL2111385,Cannabinoid receptor,Rattus norvegicus,Ki,46.0,nM,7.34
+THC,CHEMBL465,CHEMBL2096981,Cannabinoid receptor,Homo sapiens,Ki,41.0,nM,7.39
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,28.5,nM,7.54
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,25.0,nM,7.6
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,41.0,nM,7.39
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,36.0,nM,7.44
+THC,CHEMBL465,CHEMBL3571,Cannabinoid receptor 1,Rattus norvegicus,Ki,41.0,nM,7.39
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,36.0,nM,7.44
+THC,CHEMBL465,CHEMBL3571,Cannabinoid receptor 1,Rattus norvegicus,Ki,37.0,nM,7.43
+THC,CHEMBL465,CHEMBL612545,Unchecked,,Ki,20.0,nM,7.7
+THC,CHEMBL465,CHEMBL3571,Cannabinoid receptor 1,Rattus norvegicus,EC50,199.53,nM,6.7
+THC,CHEMBL465,CHEMBL5373,Cannabinoid receptor 2,Mus musculus,Ki,9.2,nM,8.04
+THC,CHEMBL465,CHEMBL3037,Cannabinoid receptor 1,Mus musculus,Ki,40.0,nM,7.4
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,3.3,nM,8.48
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,17.0,nM,7.77
+THC,CHEMBL465,CHEMBL3571,Cannabinoid receptor 1,Rattus norvegicus,Ki,41.0,nM,7.39
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,36.0,nM,7.44
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,41.0,nM,7.39
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,2.9,nM,8.54
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,1.5,nM,8.82
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,40.0,nM,7.4
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,36.0,nM,7.44
+THC,CHEMBL465,CHEMBL5160,Transient receptor potential cation channel subfamily A member 1,Rattus norvegicus,EC50,230.0,nM,6.64
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,36.0,nM,7.44
+THC,CHEMBL465,CHEMBL3571,Cannabinoid receptor 1,Rattus norvegicus,Ki,41.0,nM,7.39
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,36.0,nM,7.44
+THC,CHEMBL465,CHEMBL3571,Cannabinoid receptor 1,Rattus norvegicus,Ki,41.0,nM,7.39
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,IC50,2.8,nM,8.55
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,IC50,9.5,nM,8.02
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,10.0,nM,8.0
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,EC50,17.0,nM,7.77
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,24.0,nM,7.62
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,41.0,nM,7.39
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,36.0,nM,7.44
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,71.6,nM,7.14
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,3.88,nM,8.41
+THC,CHEMBL465,CHEMBL2384898,N-arachidonyl glycine receptor,Homo sapiens,EC50,4610.0,nM,5.34
+THC,CHEMBL465,CHEMBL2384898,N-arachidonyl glycine receptor,Homo sapiens,EC50,4610.0,nM,5.34
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,71.6,nM,7.14
+THC,CHEMBL465,CHEMBL2384898,N-arachidonyl glycine receptor,Homo sapiens,EC50,960.0,nM,6.02
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,3.88,nM,8.41
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,36.4,nM,7.44
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,40.7,nM,7.39
+THC,CHEMBL465,CHEMBL612545,Unchecked,,Ki,302.0,nM,6.52
+THC,CHEMBL465,CHEMBL3571,Cannabinoid receptor 1,Rattus norvegicus,Ki,39.5,nM,7.4
+THC,CHEMBL465,CHEMBL5373,Cannabinoid receptor 2,Mus musculus,Ki,40.0,nM,7.4
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,22.0,nM,7.66
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,46.0,nM,7.34
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,12.3,nM,7.91
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,EC50,77.5,nM,7.11
+THC,CHEMBL465,CHEMBL400,MDA-MB-231,Homo sapiens,IC50,5000.0,nM,5.3
+THC,CHEMBL465,CHEMBL5845,Glycine receptor subunit alpha-1,Homo sapiens,EC50,1300.0,nM,5.89
+THC,CHEMBL465,CHEMBL3037,Cannabinoid receptor 1,Mus musculus,Ki,15.3,nM,7.82
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,42.0,nM,7.38
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,18.0,nM,7.75
+THC,CHEMBL465,CHEMBL3571,Cannabinoid receptor 1,Rattus norvegicus,Ki,36.0,nM,7.44
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,39.5,nM,7.4
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,40.0,nM,7.4
+THC,CHEMBL465,CHEMBL3037,Cannabinoid receptor 1,Mus musculus,EC50,77.0,nM,7.11
+THC,CHEMBL465,CHEMBL234,D(3) dopamine receptor,Homo sapiens,EC50,10.2,nM,7.99
+THC,CHEMBL465,CHEMBL612545,Unchecked,,Ki,2470.0,nM,5.61
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,40.0,nM,7.4
+THC,CHEMBL465,CHEMBL2111385,Cannabinoid receptor,Rattus norvegicus,Ki,82.0,nM,7.09
+THC,CHEMBL465,CHEMBL5373,Cannabinoid receptor 2,Mus musculus,EC50,7.3,nM,8.14
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,41.0,nM,7.39
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,36.0,nM,7.44
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,40.7,nM,7.39
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,36.4,nM,7.44
+THC,CHEMBL465,CHEMBL3571,Cannabinoid receptor 1,Rattus norvegicus,Ki,39.5,nM,7.4
+THC,CHEMBL465,CHEMBL5373,Cannabinoid receptor 2,Mus musculus,Ki,40.0,nM,7.4
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,36.4,nM,7.44
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,22.0,nM,7.66
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,47.0,nM,7.33
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,EC50,43.0,nM,7.37
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,12.0,nM,7.92
+THC,CHEMBL465,CHEMBL364,Plasmodium falciparum,Plasmodium falciparum,IC50,790.0,nM,6.1
+THC,CHEMBL465,CHEMBL364,Plasmodium falciparum,Plasmodium falciparum,IC50,720.0,nM,6.14
+THC,CHEMBL465,CHEMBL1075319,Transient receptor potential cation channel subfamily M member 8,Homo sapiens,IC50,160.0,nM,6.8
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,40.7,nM,7.39
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,36.4,nM,7.44
+THC,CHEMBL465,CHEMBL2384898,N-arachidonyl glycine receptor,Homo sapiens,EC50,3370.0,nM,5.47
+THC,CHEMBL465,CHEMBL3259470,G-protein coupled receptor 183,Homo sapiens,EC50,38.0,nM,7.42
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,EC50,6.73,nM,8.17
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,1.42,nM,8.85
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,18.0,nM,7.75
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,EC50,269.0,nM,6.57
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,42.0,nM,7.38
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,EC50,327.0,nM,6.49
+THC,CHEMBL465,CHEMBL612545,Unchecked,,IC50,2700.0,nM,5.57
+THC,CHEMBL465,CHEMBL3691,Autotaxin,Homo sapiens,EC50,460.0,nM,6.34
+THC,CHEMBL465,CHEMBL218,Cannabinoid receptor 1,Homo sapiens,Ki,39.0,nM,7.41
+THC,CHEMBL465,CHEMBL253,Cannabinoid receptor 2,Homo sapiens,Ki,30.0,nM,7.52

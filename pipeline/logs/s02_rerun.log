@@ -1,0 +1,18 @@
+ComplexI-7W1Z  7W1Z [2.6] | Complex I-49kD                     [Sus scrofa] chQ | 970=(2R,6aS,12aS)-8,9-dimethox  29at | rec 2ch  585aa | 22 res<=4.5A OK
+ComplexI-6ZKL  6ZKL [3.1] | Mitochondrial complex I, PSST subu [Ovis aries] ch6 | 970=(2R,6aS,12aS)-8,9-dimethox  29at | rec 2ch  581aa | 23 res<=4.5A OK
+Cnr1-5XRA      5XRA [2.8] | Cannabinoid receptor 1,Flavodoxin, [Homo sapiens|Nitratide] chA | 8D3=(6aR,10aR)-3-(8-bromanyl-2  28at | rec 1ch  428aa | 23 res<=4.5A OK
+Cnr2-5ZTY      5ZTY [2.8] | G protein coupled receptor,T4 lyso [Homo sapiens|Tequatrov] chA | 9JU=N-(adamantan-1-yl)-1-(5-hy  31at | rec 1ch  449aa | 22 res<=4.5A OK
+Cnr2-6KPF      6KPF [2.9] | Cannabinoid receptor 2             [Homo sapiens] chR | E3R=7-[(6aR,9R,10aR)-1-Hydroxy  29at | rec 1ch  290aa | 24 res<=4.5A OK
+Pparg-2PRG     2PRG [2.3] | PEROXISOME PROLIFERATOR ACTIVATED  [Homo sapiens] chA | BRL=2,4-THIAZOLIDIINEDIONE, 5-  25at | rec 1ch  271aa | 20 res<=4.5A OK
+Pparg-7AWC     7AWC [1.74] | Peroxisome proliferator-activated  [Homo sapiens] chA | BRL=2,4-THIAZOLIDIINEDIONE, 5-  25at | rec 1ch  271aa | 22 res<=4.5A OK
+Cyp3a4-3UA1    3UA1 [2.15] | Cytochrome P450 3A4                [Homo sapiens] chA | 08Y=bromoergocryptine           43at | rec 1ch  456aa | 22 res<=4.5A OK
+Cyp3a4-9PLJ    9PLJ [2.72] | Cytochrome P450 3A4                [Homo sapiens] chA | TCI=(6aR,10aR)-6,6,9-trimethyl  23at | rec 1ch  462aa | 14 res<=4.5A OK
+Fabp1-6MP4     6MP4 [2.502] | Fatty acid-binding protein, liver  [Homo sapiens] chA | TCI=(6aR,10aR)-6,6,9-trimethyl  23at | rec 1ch  136aa | 23 res<=4.5A OK
+Gstp1-3DGQ     3DGQ [1.6] | Glutathione S-transferase P        [Homo sapiens] chA | EAA=ETHACRYNIC ACID             19at | rec 1ch  210aa | 9 res<=4.5A OK
+Gstp1-5J41     5J41 [1.19035345576] | Glutathione S-transferase P        [Homo sapiens] chA | 3LF=3-(3,4,5-trimethoxyphenyl)  17at | rec 1ch  209aa | 8 res<=4.5A OK
+Keap1-4L7B     4L7B [2.41] | Kelch-like ECH-associated protein  [Homo sapiens] chB | 1VV=(1S,2R)-2-{[(1S)-1-[(1,3-d  33at | rec 2ch  583aa | 18 res<=4.5A OK
+Nos2-3E7M      3E7M [2.0] | Nitric oxide synthase, inducible   [Mus musculus] chA | AT2=ETHYL 4-[(4-METHYLPYRIDIN-  19at | rec 1ch  416aa | 15 res<=4.5A OK
+Nos2-3E7G      3E7G [2.2] | Nitric oxide synthase, inducible   [Homo sapiens] chA | AT2=ETHYL 4-[(4-METHYLPYRIDIN-  19at | rec 1ch  421aa | 15 res<=4.5A OK
+Nr3c1-3MNE     3MNE [1.96] | Glucocorticoid receptor            [Mus musculus] chA | DEX=DEXAMETHASONE               28at | rec 1ch  253aa | 22 res<=4.5A OK
+
+Todas as estruturas passaram nas conferencias.

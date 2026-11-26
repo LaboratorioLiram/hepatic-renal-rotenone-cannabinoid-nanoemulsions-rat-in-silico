@@ -1,0 +1,13 @@
+{
+ "A": {
+  "auth_chain": "A",
+  "desc": "Glutathione S-transferase P",
+  "organism": [
+   "Homo sapiens"
+  ],
+  "uniprot": [
+   "P09211"
+  ],
+  "main": true
+ }
+}

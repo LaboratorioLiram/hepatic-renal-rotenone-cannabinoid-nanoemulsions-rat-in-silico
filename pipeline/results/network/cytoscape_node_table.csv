@@ -1,0 +1,66 @@
+SUID,shared name,name,selected,id,degree,origin,class,docked
+258,KCNMA1,KCNMA1,False,KCNMA1,2,chembl,Ion channel,no
+261,KEAP1,KEAP1,False,KEAP1,25,docked,Transcription / signalling,yes
+264,LMNA,LMNA,False,LMNA,9,chembl,Other,no
+267,MT-ND1,MT-ND1,False,MT-ND1,13,docked,Respiratory complex I,yes
+270,MT-ND4,MT-ND4,False,MT-ND4,8,chembl,Respiratory complex I,no
+273,MT-ND5,MT-ND5,False,MT-ND5,9,paper,Respiratory complex I,no
+276,MTOR,MTOR,False,MTOR,28,chembl,Enzyme,no
+279,NDUFA9,NDUFA9,False,NDUFA9,11,paper,Respiratory complex I,no
+282,NDUFS2,NDUFS2,False,NDUFS2,10,docked,Respiratory complex I,yes
+285,NDUFS3,NDUFS3,False,NDUFS3,11,paper,Respiratory complex I,no
+288,NDUFS7,NDUFS7,False,NDUFS7,9,docked,Respiratory complex I,yes
+291,NDUFV1,NDUFV1,False,NDUFV1,11,paper,Respiratory complex I,no
+294,NFE2L2,NFE2L2,False,NFE2L2,32,paper,Transcription / signalling,no
+297,NFKB1,NFKB1,False,NFKB1,31,paper,Transcription / signalling,no
+300,NOS1,NOS1,False,NOS1,17,paper,Enzyme,no
+303,NOS2,NOS2,False,NOS2,21,docked,Enzyme,yes
+306,NOS3,NOS3,False,NOS3,26,paper,Enzyme,no
+309,NQO1,NQO1,False,NQO1,29,paper,Enzyme,no
+312,NR1I2,NR1I2,False,NR1I2,16,chembl,Nuclear receptor,no
+315,NR3C1,NR3C1,False,NR3C1,15,docked,Nuclear receptor,yes
+318,OPRM1,OPRM1,False,OPRM1,12,chembl,GPCR,no
+321,PDE9A,PDE9A,False,PDE9A,3,chembl,Enzyme,no
+324,PPARG,PPARG,False,PPARG,35,docked,Nuclear receptor,yes
+327,PTGS2,PTGS2,False,PTGS2,32,paper,Enzyme,no
+330,SLC29A1,SLC29A1,False,SLC29A1,1,chembl,Transport / binding,no
+333,SMN1,SMN1,False,SMN1,4,chembl,Other,no
+336,SOD1,SOD1,False,SOD1,27,paper,Enzyme,no
+339,SOD2,SOD2,False,SOD2,31,paper,Enzyme,no
+342,TNF,TNF,False,TNF,33,paper,Cytokine / apoptosis,no
+345,TP53,TP53,False,TP53,32,paper,Transcription / signalling,no
+348,TRPM8,TRPM8,False,TRPM8,4,chembl,Ion channel,no
+351,TRPV1,TRPV1,False,TRPV1,16,chembl,Ion channel,no
+155,ALB,ALB,False,ALB,39,paper,Transport / binding,no
+162,BAX,BAX,False,BAX,25,paper,Cytokine / apoptosis,no
+165,BCL2,BCL2,False,BCL2,29,paper,Cytokine / apoptosis,no
+168,CASP1,CASP1,False,CASP1,22,chembl,Enzyme,no
+171,CASP3,CASP3,False,CASP3,29,paper,Enzyme,no
+174,CASP9,CASP9,False,CASP9,22,paper,Enzyme,no
+177,CAT,CAT,False,CAT,4,paper,Enzyme,no
+180,CNR1,CNR1,False,CNR1,12,docked+chembl,GPCR,yes
+183,CNR2,CNR2,False,CNR2,6,docked+chembl,GPCR,yes
+186,CYCS,CYCS,False,CYCS,37,paper,Cytokine / apoptosis,no
+189,CYP19A1,CYP19A1,False,CYP19A1,19,chembl,Enzyme,no
+192,CYP1A1,CYP1A1,False,CYP1A1,22,chembl,Enzyme,no
+195,CYP2B6,CYP2B6,False,CYP2B6,14,chembl,Enzyme,no
+198,CYP2C19,CYP2C19,False,CYP2C19,13,chembl,Enzyme,no
+201,CYP3A4,CYP3A4,False,CYP3A4,21,docked+chembl,Enzyme,yes
+204,CYP3A5,CYP3A5,False,CYP3A5,11,chembl,Enzyme,no
+207,DRD2,DRD2,False,DRD2,7,chembl,GPCR,no
+210,DRD3,DRD3,False,DRD3,2,chembl,GPCR,no
+213,ENPP2,ENPP2,False,ENPP2,1,chembl,Enzyme,no
+216,FABP1,FABP1,False,FABP1,7,docked,Transport / binding,yes
+219,GABRB2,GABRB2,False,GABRB2,2,chembl,Ion channel,no
+222,GOT1,GOT1,False,GOT1,9,paper,Enzyme,no
+225,GOT2,GOT2,False,GOT2,17,paper,Enzyme,no
+228,GPR18,GPR18,False,GPR18,7,chembl,GPCR,no
+231,GPR183,GPR183,False,GPR183,4,chembl,GPCR,no
+234,GPR55,GPR55,False,GPR55,8,chembl,GPCR,no
+237,GPT,GPT,False,GPT,28,paper,Enzyme,no
+240,GSTA1,GSTA1,False,GSTA1,13,paper,Enzyme,no
+243,GSTM1,GSTM1,False,GSTM1,14,paper,Enzyme,no
+246,GSTP1,GSTP1,False,GSTP1,19,docked,Enzyme,yes
+249,HMOX1,HMOX1,False,HMOX1,30,paper,Enzyme,no
+252,IL1B,IL1B,False,IL1B,35,paper,Cytokine / apoptosis,no
+255,IL6,IL6,False,IL6,37,paper,Cytokine / apoptosis,no

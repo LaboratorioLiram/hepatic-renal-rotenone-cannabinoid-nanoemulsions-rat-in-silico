@@ -1,0 +1,17 @@
+gene,pdb,organism,ref,ref_name,category,vina_mean,vina_sd,vina_best_any,vinardo_mean,vinardo_sd,vinardo_best_any
+ComplexI-7W1Z,7W1Z,Sus scrofa,970,Rotenone,both,0.48,0.01,0.47,0.41,0.0,0.41
+ComplexI-6ZKL,6ZKL,Ovis aries,970,Rotenone,both,0.36,0.01,0.35,0.38,0.0,0.38
+Cnr1-5XRA,5XRA,Homo sapiens,8D3,AM11542,both,0.78,0.0,0.78,0.75,0.01,0.73
+Cnr2-5ZTY,5ZTY,Homo sapiens,9JU,AM10257,both,0.66,0.1,0.58,0.56,0.0,0.54
+Cnr2-6KPF,6KPF,Homo sapiens,E3R,AM12033,both,0.98,0.14,0.79,0.82,0.12,0.73
+Pparg-2PRG,2PRG,Homo sapiens,BRL,Rosiglitazone,none,6.35,0.92,1.46,5.39,3.37,1.57
+Pparg-7AWC,7AWC,Homo sapiens,BRL,Rosiglitazone,vinardo_only,5.1,2.42,0.65,1.85,0.13,1.67
+Cyp3a4-3UA1,3UA1,Homo sapiens,08Y,Bromoergocryptine,both,1.63,0.0,1.55,1.44,0.0,1.44
+Cyp3a4-9PLJ,9PLJ,Homo sapiens,TCI,THC,none,8.07,0.15,1.88,7.83,0.0,0.6
+Fabp1-6MP4,6MP4,Homo sapiens,TCI,THC,none,7.34,0.01,1.26,6.57,0.0,1.22
+Gstp1-3DGQ,3DGQ,Homo sapiens,EAA,Ethacrynic acid,none,7.76,0.02,5.17,7.17,0.01,5.17
+Gstp1-5J41,5J41,Homo sapiens,3LF,Piperlongumine hydrolysis product,none,6.41,0.01,1.89,3.57,0.04,2.8
+Keap1-4L7B,4L7B,Homo sapiens,1VV,KEAP1 Kelch inhibitor,none,5.94,0.0,5.26,7.14,0.0,5.17
+Nos2-3E7M,3E7M,Mus musculus,AT2,AR-C95791,both,1.28,0.01,1.26,1.29,0.53,0.91
+Nos2-3E7G,3E7G,Homo sapiens,AT2,AR-C95791,both,1.12,0.73,0.6,0.85,0.02,0.83
+Nr3c1-3MNE,3MNE,Mus musculus,DEX,Dexamethasone,both,0.29,0.0,0.29,0.28,0.0,0.28

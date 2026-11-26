@@ -1,0 +1,9 @@
+Cnr1-5XRA ja pronto
+Cnr2-5ZTY ja pronto
+Pparg-2PRG P37231 -> CHEMBL235 Peroxisome proliferator-activated receptor gamma
+   moleculas=4317 ativos(>=7)=1248 inativos(<=5)=369
+   conjunto: 15 ativos / 30 inativos | atomos pesados medios: ativos 35.5 x inativos 35.6
+Nos2-3E7G P35228 -> CHEMBL4481 Nitric oxide synthase, inducible
+   moleculas=894 ativos(>=7)=195 inativos(<=5)=236
+   conjunto: 15 ativos / 30 inativos | atomos pesados medios: ativos 28.1 x inativos 27.8
+[('Pparg-2PRG', 'CHEMBL235', 15, 30, 'ok'), ('Nos2-3E7G', 'CHEMBL4481', 15, 30, 'ok')]

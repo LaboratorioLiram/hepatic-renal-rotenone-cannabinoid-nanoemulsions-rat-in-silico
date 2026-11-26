@@ -1,0 +1,13 @@
+{
+ "A": {
+  "auth_chain": "A",
+  "desc": "Fatty acid-binding protein, liver",
+  "organism": [
+   "Homo sapiens"
+  ],
+  "uniprot": [
+   "P07148"
+  ],
+  "main": true
+ }
+}

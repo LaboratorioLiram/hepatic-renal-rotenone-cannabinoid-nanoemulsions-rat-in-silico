@@ -1,0 +1,24 @@
+{
+ "A": {
+  "auth_chain": "B",
+  "desc": "Kelch-like ECH-associated protein 1",
+  "organism": [
+   "Homo sapiens"
+  ],
+  "uniprot": [
+   "Q14145"
+  ],
+  "main": true
+ },
+ "B": {
+  "auth_chain": "A",
+  "desc": "Kelch-like ECH-associated protein 1",
+  "organism": [
+   "Homo sapiens"
+  ],
+  "uniprot": [
+   "Q14145"
+  ],
+  "main": false
+ }
+}

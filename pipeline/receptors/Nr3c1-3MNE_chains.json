@@ -1,0 +1,13 @@
+{
+ "A": {
+  "auth_chain": "A",
+  "desc": "Glucocorticoid receptor",
+  "organism": [
+   "Mus musculus"
+  ],
+  "uniprot": [
+   "P06537"
+  ],
+  "main": true
+ }
+}

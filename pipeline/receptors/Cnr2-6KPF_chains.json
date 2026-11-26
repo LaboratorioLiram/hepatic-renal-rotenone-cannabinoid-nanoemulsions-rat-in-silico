@@ -1,0 +1,13 @@
+{
+ "A": {
+  "auth_chain": "R",
+  "desc": "Cannabinoid receptor 2",
+  "organism": [
+   "Homo sapiens"
+  ],
+  "uniprot": [
+   "P34972"
+  ],
+  "main": true
+ }
+}

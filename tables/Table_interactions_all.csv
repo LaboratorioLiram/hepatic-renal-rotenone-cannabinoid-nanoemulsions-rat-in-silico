@@ -1,0 +1,569 @@
+gene,pdb,ligand,kind,resnr,restype,reschain,dist
+ComplexI-7W1Z,7W1Z,Rotenone,Hydrophobic,66,THR,B,3.83
+ComplexI-7W1Z,7W1Z,Rotenone,Hydrophobic,93,PHE,B,3.67
+ComplexI-7W1Z,7W1Z,Rotenone,Hydrophobic,200,PHE,A,3.66
+ComplexI-7W1Z,7W1Z,Rotenone,Hydrophobic,201,PHE,A,4.0
+ComplexI-7W1Z,7W1Z,Rotenone,Hydrophobic,80,ALA,B,3.53
+ComplexI-7W1Z,7W1Z,Rotenone,Hydrophobic,66,THR,B,3.89
+ComplexI-7W1Z,7W1Z,Rotenone,Hydrophobic,200,PHE,A,3.66
+ComplexI-7W1Z,7W1Z,Rotenone,Hydrogen bond,68,GLY,B,3.64
+ComplexI-7W1Z,7W1Z,Cannabidiol,Hydrophobic,142,VAL,A,3.9
+ComplexI-7W1Z,7W1Z,Cannabidiol,Hydrophobic,457,VAL,A,3.25
+ComplexI-7W1Z,7W1Z,Cannabidiol,Hydrogen bond,68,GLY,B,3.91
+ComplexI-7W1Z,7W1Z,Delta9-tetrahydrocannabinol,Hydrophobic,80,ALA,B,3.92
+ComplexI-7W1Z,7W1Z,Delta9-tetrahydrocannabinol,Hydrophobic,93,PHE,B,3.7
+ComplexI-7W1Z,7W1Z,Delta9-tetrahydrocannabinol,Hydrophobic,200,PHE,A,3.52
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrophobic,159,LEU,B,3.67
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrophobic,167,PHE,B,3.59
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrophobic,168,PHE,B,3.59
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrophobic,76,PHE,A,3.99
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrophobic,76,PHE,A,3.55
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrogen bond,59,HIS,B,3.53
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrogen bond,51,GLY,A,3.12
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrogen bond,108,TYR,B,2.85
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrophobic,156,THR,B,3.6
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrophobic,159,LEU,B,3.6
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrophobic,159,LEU,B,3.34
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrophobic,167,PHE,B,3.91
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrophobic,168,PHE,B,3.88
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrophobic,63,ALA,A,3.31
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrophobic,76,PHE,A,3.85
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrophobic,76,PHE,A,3.68
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrophobic,167,PHE,B,3.49
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrogen bond,59,HIS,B,3.17
+ComplexI-6ZKL,6ZKL,Rotenone,Hydrogen bond,51,GLY,A,3.32
+ComplexI-6ZKL,6ZKL,Cannabidiol,Hydrophobic,59,HIS,B,3.77
+ComplexI-6ZKL,6ZKL,Cannabidiol,Hydrophobic,109,VAL,B,3.58
+ComplexI-6ZKL,6ZKL,Cannabidiol,Hydrophobic,109,VAL,B,3.65
+ComplexI-6ZKL,6ZKL,Cannabidiol,Hydrophobic,159,LEU,B,3.98
+ComplexI-6ZKL,6ZKL,Cannabidiol,Hydrophobic,108,TYR,B,3.6
+ComplexI-6ZKL,6ZKL,Cannabidiol,Hydrophobic,424,VAL,B,3.06
+ComplexI-6ZKL,6ZKL,Cannabidiol,Hydrogen bond,59,HIS,B,2.98
+ComplexI-6ZKL,6ZKL,Delta9-tetrahydrocannabinol,Hydrophobic,56,PRO,B,3.6
+ComplexI-6ZKL,6ZKL,Delta9-tetrahydrocannabinol,Hydrophobic,109,VAL,B,3.93
+ComplexI-6ZKL,6ZKL,Delta9-tetrahydrocannabinol,Hydrophobic,167,PHE,B,3.64
+ComplexI-6ZKL,6ZKL,Delta9-tetrahydrocannabinol,Hydrophobic,424,VAL,B,3.68
+ComplexI-6ZKL,6ZKL,Delta9-tetrahydrocannabinol,Hydrophobic,56,ALA,A,3.75
+ComplexI-6ZKL,6ZKL,Delta9-tetrahydrocannabinol,Hydrophobic,57,VAL,A,3.9
+ComplexI-6ZKL,6ZKL,Delta9-tetrahydrocannabinol,Hydrophobic,76,PHE,A,3.75
+ComplexI-6ZKL,6ZKL,Delta9-tetrahydrocannabinol,Hydrophobic,56,PRO,B,3.57
+ComplexI-6ZKL,6ZKL,Delta9-tetrahydrocannabinol,Hydrophobic,108,TYR,B,3.75
+ComplexI-6ZKL,6ZKL,Delta9-tetrahydrocannabinol,Hydrophobic,159,LEU,B,3.2
+ComplexI-6ZKL,6ZKL,Delta9-tetrahydrocannabinol,Hydrogen bond,59,HIS,B,3.43
+ComplexI-6ZKL,6ZKL,Delta9-tetrahydrocannabinol,Hydrogen bond,49,THR,A,3.9
+ComplexI-6ZKL,6ZKL,Delta9-tetrahydrocannabinol,Hydrogen bond,160,ASP,B,2.98
+Cnr1-5XRA,5XRA,AM11542,Hydrophobic,177,PHE,A,3.47
+Cnr1-5XRA,5XRA,AM11542,Hydrophobic,177,PHE,A,3.89
+Cnr1-5XRA,5XRA,AM11542,Hydrophobic,196,VAL,A,3.76
+Cnr1-5XRA,5XRA,AM11542,Hydrophobic,197,THR,A,3.62
+Cnr1-5XRA,5XRA,AM11542,Hydrophobic,279,TRP,A,3.45
+Cnr1-5XRA,5XRA,AM11542,Hydrophobic,359,LEU,A,3.55
+Cnr1-5XRA,5XRA,AM11542,Hydrophobic,379,PHE,A,3.79
+Cnr1-5XRA,5XRA,AM11542,Hydrophobic,170,PHE,A,3.77
+Cnr1-5XRA,5XRA,AM11542,Hydrophobic,189,PHE,A,3.73
+Cnr1-5XRA,5XRA,AM11542,Hydrogen bond,383,SER,A,2.8
+Cnr1-5XRA,5XRA,Rotenone,Hydrophobic,170,PHE,A,3.71
+Cnr1-5XRA,5XRA,Rotenone,Hydrophobic,174,PHE,A,3.74
+Cnr1-5XRA,5XRA,Rotenone,Hydrophobic,193,LEU,A,3.77
+Cnr1-5XRA,5XRA,Rotenone,Hydrophobic,196,VAL,A,3.8
+Cnr1-5XRA,5XRA,Rotenone,Hydrophobic,197,THR,A,2.99
+Cnr1-5XRA,5XRA,Rotenone,Hydrophobic,268,PHE,A,3.56
+Cnr1-5XRA,5XRA,Rotenone,Hydrophobic,268,PHE,A,3.48
+Cnr1-5XRA,5XRA,Rotenone,Hydrophobic,379,PHE,A,3.25
+Cnr1-5XRA,5XRA,Rotenone,Hydrogen bond,197,THR,A,3.29
+Cnr1-5XRA,5XRA,Rotenone,pi-Stacking,279,TRP,A,3.86
+Cnr1-5XRA,5XRA,Cannabidiol,Hydrophobic,170,PHE,A,3.38
+Cnr1-5XRA,5XRA,Cannabidiol,Hydrophobic,170,PHE,A,3.91
+Cnr1-5XRA,5XRA,Cannabidiol,Hydrophobic,174,PHE,A,3.72
+Cnr1-5XRA,5XRA,Cannabidiol,Hydrophobic,177,PHE,A,3.48
+Cnr1-5XRA,5XRA,Cannabidiol,Hydrophobic,196,VAL,A,3.27
+Cnr1-5XRA,5XRA,Cannabidiol,Hydrophobic,268,PHE,A,3.49
+Cnr1-5XRA,5XRA,Cannabidiol,Hydrophobic,380,ALA,A,3.91
+Cnr1-5XRA,5XRA,Cannabidiol,Hydrophobic,110,VAL,A,3.7
+Cnr1-5XRA,5XRA,Cannabidiol,Hydrophobic,174,PHE,A,3.18
+Cnr1-5XRA,5XRA,Cannabidiol,Hydrophobic,189,PHE,A,3.58
+Cnr1-5XRA,5XRA,Cannabidiol,Hydrophobic,193,LEU,A,3.3
+Cnr1-5XRA,5XRA,Cannabidiol,Hydrophobic,376,LYS,A,3.47
+Cnr1-5XRA,5XRA,Cannabidiol,Hydrophobic,379,PHE,A,3.53
+Cnr1-5XRA,5XRA,Cannabidiol,Hydrogen bond,383,SER,A,3.09
+Cnr1-5XRA,5XRA,Cannabidiol,Hydrogen bond,383,SER,A,3.09
+Cnr1-5XRA,5XRA,Cannabidiol,pi-Stacking,268,PHE,A,5.47
+Cnr1-5XRA,5XRA,Delta9-tetrahydrocannabinol,Hydrophobic,170,PHE,A,3.58
+Cnr1-5XRA,5XRA,Delta9-tetrahydrocannabinol,Hydrophobic,170,PHE,A,3.99
+Cnr1-5XRA,5XRA,Delta9-tetrahydrocannabinol,Hydrophobic,177,PHE,A,3.37
+Cnr1-5XRA,5XRA,Delta9-tetrahydrocannabinol,Hydrophobic,193,LEU,A,3.96
+Cnr1-5XRA,5XRA,Delta9-tetrahydrocannabinol,Hydrophobic,196,VAL,A,3.79
+Cnr1-5XRA,5XRA,Delta9-tetrahydrocannabinol,Hydrophobic,200,PHE,A,3.68
+Cnr1-5XRA,5XRA,Delta9-tetrahydrocannabinol,Hydrophobic,268,PHE,A,3.83
+Cnr1-5XRA,5XRA,Delta9-tetrahydrocannabinol,Hydrophobic,279,TRP,A,3.83
+Cnr1-5XRA,5XRA,Delta9-tetrahydrocannabinol,Hydrophobic,279,TRP,A,3.8
+Cnr1-5XRA,5XRA,Delta9-tetrahydrocannabinol,Hydrophobic,379,PHE,A,3.98
+Cnr1-5XRA,5XRA,Delta9-tetrahydrocannabinol,Hydrophobic,177,PHE,A,3.63
+Cnr1-5XRA,5XRA,Delta9-tetrahydrocannabinol,Hydrophobic,189,PHE,A,3.3
+Cnr1-5XRA,5XRA,Delta9-tetrahydrocannabinol,Hydrophobic,200,PHE,A,3.7
+Cnr1-5XRA,5XRA,Delta9-tetrahydrocannabinol,Hydrogen bond,383,SER,A,2.81
+Cnr2-5ZTY,5ZTY,AM10257,Hydrophobic,87,PHE,A,3.73
+Cnr2-5ZTY,5ZTY,AM10257,Hydrophobic,94,PHE,A,3.85
+Cnr2-5ZTY,5ZTY,AM10257,Hydrophobic,110,ILE,A,3.8
+Cnr2-5ZTY,5ZTY,AM10257,Hydrophobic,183,PHE,A,3.91
+Cnr2-5ZTY,5ZTY,AM10257,Hydrophobic,183,PHE,A,3.75
+Cnr2-5ZTY,5ZTY,AM10257,Hydrophobic,262,LEU,A,3.69
+Cnr2-5ZTY,5ZTY,AM10257,Hydrogen bond,114,THR,A,3.66
+Cnr2-5ZTY,5ZTY,AM10257,Hydrogen bond,114,THR,A,3.66
+Cnr2-5ZTY,5ZTY,AM10257,pi-Stacking,117,PHE,A,5.1
+Cnr2-5ZTY,5ZTY,AM10257,pi-Stacking,258,TRP,A,5.13
+Cnr2-5ZTY,5ZTY,Rotenone,Hydrophobic,91,PHE,A,3.57
+Cnr2-5ZTY,5ZTY,Rotenone,Hydrophobic,110,ILE,A,3.31
+Cnr2-5ZTY,5ZTY,Rotenone,Hydrophobic,110,ILE,A,3.63
+Cnr2-5ZTY,5ZTY,Rotenone,Hydrophobic,183,PHE,A,3.57
+Cnr2-5ZTY,5ZTY,Rotenone,Hydrophobic,194,TRP,A,3.94
+Cnr2-5ZTY,5ZTY,Rotenone,Hydrophobic,281,PHE,A,3.3
+Cnr2-5ZTY,5ZTY,Rotenone,Hydrophobic,117,PHE,A,3.8
+Cnr2-5ZTY,5ZTY,Rotenone,pi-Stacking,95,HIS,A,4.57
+Cnr2-5ZTY,5ZTY,Rotenone,pi-Stacking,183,PHE,A,4.75
+Cnr2-5ZTY,5ZTY,Cannabidiol,Hydrophobic,25,TYR,A,3.92
+Cnr2-5ZTY,5ZTY,Cannabidiol,Hydrophobic,91,PHE,A,3.79
+Cnr2-5ZTY,5ZTY,Cannabidiol,Hydrophobic,94,PHE,A,3.62
+Cnr2-5ZTY,5ZTY,Cannabidiol,Hydrophobic,94,PHE,A,3.74
+Cnr2-5ZTY,5ZTY,Cannabidiol,Hydrophobic,94,PHE,A,3.7
+Cnr2-5ZTY,5ZTY,Cannabidiol,Hydrophobic,106,PHE,A,3.43
+Cnr2-5ZTY,5ZTY,Cannabidiol,Hydrophobic,113,VAL,A,3.04
+Cnr2-5ZTY,5ZTY,Cannabidiol,Hydrophobic,182,LEU,A,3.81
+Cnr2-5ZTY,5ZTY,Cannabidiol,Hydrophobic,183,PHE,A,3.52
+Cnr2-5ZTY,5ZTY,Cannabidiol,Hydrophobic,282,ALA,A,3.82
+Cnr2-5ZTY,5ZTY,Cannabidiol,Hydrophobic,27,ILE,A,3.39
+Cnr2-5ZTY,5ZTY,Cannabidiol,Hydrophobic,278,LYS,A,3.62
+Cnr2-5ZTY,5ZTY,Cannabidiol,Hydrophobic,278,LYS,A,3.47
+Cnr2-5ZTY,5ZTY,Cannabidiol,Hydrophobic,281,PHE,A,3.58
+Cnr2-5ZTY,5ZTY,Cannabidiol,Hydrogen bond,285,SER,A,4.0
+Cnr2-5ZTY,5ZTY,Cannabidiol,pi-Stacking,95,HIS,A,4.62
+Cnr2-5ZTY,5ZTY,Delta9-tetrahydrocannabinol,Hydrophobic,87,PHE,A,3.67
+Cnr2-5ZTY,5ZTY,Delta9-tetrahydrocannabinol,Hydrophobic,94,PHE,A,3.66
+Cnr2-5ZTY,5ZTY,Delta9-tetrahydrocannabinol,Hydrophobic,94,PHE,A,3.72
+Cnr2-5ZTY,5ZTY,Delta9-tetrahydrocannabinol,Hydrophobic,110,ILE,A,3.72
+Cnr2-5ZTY,5ZTY,Delta9-tetrahydrocannabinol,Hydrophobic,113,VAL,A,3.96
+Cnr2-5ZTY,5ZTY,Delta9-tetrahydrocannabinol,Hydrophobic,117,PHE,A,3.71
+Cnr2-5ZTY,5ZTY,Delta9-tetrahydrocannabinol,Hydrophobic,117,PHE,A,3.75
+Cnr2-5ZTY,5ZTY,Delta9-tetrahydrocannabinol,Hydrophobic,117,PHE,A,3.7
+Cnr2-5ZTY,5ZTY,Delta9-tetrahydrocannabinol,Hydrophobic,194,TRP,A,3.71
+Cnr2-5ZTY,5ZTY,Delta9-tetrahydrocannabinol,Hydrophobic,258,TRP,A,3.78
+Cnr2-5ZTY,5ZTY,Delta9-tetrahydrocannabinol,Hydrophobic,281,PHE,A,3.7
+Cnr2-5ZTY,5ZTY,Delta9-tetrahydrocannabinol,Hydrophobic,87,PHE,A,3.75
+Cnr2-6KPF,6KPF,AM12033,Hydrophobic,91,PHE,A,3.65
+Cnr2-6KPF,6KPF,AM12033,Hydrophobic,94,PHE,A,3.65
+Cnr2-6KPF,6KPF,AM12033,Hydrophobic,113,VAL,A,3.66
+Cnr2-6KPF,6KPF,AM12033,Hydrophobic,117,PHE,A,3.56
+Cnr2-6KPF,6KPF,AM12033,Hydrophobic,183,PHE,A,3.69
+Cnr2-6KPF,6KPF,AM12033,Hydrophobic,184,PRO,A,3.74
+Cnr2-6KPF,6KPF,AM12033,Hydrophobic,194,TRP,A,3.57
+Cnr2-6KPF,6KPF,AM12033,Hydrophobic,194,TRP,A,3.98
+Cnr2-6KPF,6KPF,AM12033,Hydrophobic,258,TRP,A,3.87
+Cnr2-6KPF,6KPF,AM12033,Hydrophobic,261,VAL,A,3.73
+Cnr2-6KPF,6KPF,AM12033,Hydrophobic,91,PHE,A,3.64
+Cnr2-6KPF,6KPF,AM12033,Hydrophobic,114,THR,A,3.71
+Cnr2-6KPF,6KPF,AM12033,Hydrophobic,183,PHE,A,3.59
+Cnr2-6KPF,6KPF,AM12033,Hydrogen bond,285,SER,A,3.07
+Cnr2-6KPF,6KPF,Rotenone,Hydrophobic,91,PHE,A,3.15
+Cnr2-6KPF,6KPF,Rotenone,Hydrophobic,91,PHE,A,3.92
+Cnr2-6KPF,6KPF,Rotenone,Hydrophobic,94,PHE,A,3.24
+Cnr2-6KPF,6KPF,Rotenone,Hydrophobic,106,PHE,A,3.98
+Cnr2-6KPF,6KPF,Rotenone,Hydrophobic,114,THR,A,3.79
+Cnr2-6KPF,6KPF,Rotenone,Hydrophobic,87,PHE,A,3.94
+Cnr2-6KPF,6KPF,Rotenone,Hydrophobic,94,PHE,A,3.51
+Cnr2-6KPF,6KPF,Rotenone,Hydrophobic,183,PHE,A,3.45
+Cnr2-6KPF,6KPF,Rotenone,Hydrophobic,183,PHE,A,3.01
+Cnr2-6KPF,6KPF,Rotenone,Hydrophobic,281,PHE,A,3.41
+Cnr2-6KPF,6KPF,Rotenone,Hydrogen bond,114,THR,A,3.95
+Cnr2-6KPF,6KPF,Rotenone,Hydrogen bond,285,SER,A,3.37
+Cnr2-6KPF,6KPF,Cannabidiol,Hydrophobic,27,ILE,A,3.69
+Cnr2-6KPF,6KPF,Cannabidiol,Hydrophobic,91,PHE,A,3.89
+Cnr2-6KPF,6KPF,Cannabidiol,Hydrophobic,94,PHE,A,3.47
+Cnr2-6KPF,6KPF,Cannabidiol,Hydrophobic,94,PHE,A,3.73
+Cnr2-6KPF,6KPF,Cannabidiol,Hydrophobic,110,ILE,A,3.82
+Cnr2-6KPF,6KPF,Cannabidiol,Hydrophobic,113,VAL,A,3.56
+Cnr2-6KPF,6KPF,Cannabidiol,Hydrophobic,183,PHE,A,3.45
+Cnr2-6KPF,6KPF,Cannabidiol,Hydrophobic,184,PRO,A,3.78
+Cnr2-6KPF,6KPF,Cannabidiol,Hydrophobic,278,LYS,A,3.57
+Cnr2-6KPF,6KPF,Cannabidiol,Hydrophobic,282,ALA,A,3.59
+Cnr2-6KPF,6KPF,Cannabidiol,Hydrophobic,25,TYR,A,3.52
+Cnr2-6KPF,6KPF,Cannabidiol,Hydrophobic,91,PHE,A,3.55
+Cnr2-6KPF,6KPF,Cannabidiol,Hydrophobic,183,PHE,A,3.4
+Cnr2-6KPF,6KPF,Cannabidiol,pi-Stacking,95,HIS,A,4.85
+Cnr2-6KPF,6KPF,Delta9-tetrahydrocannabinol,Hydrophobic,87,PHE,A,3.51
+Cnr2-6KPF,6KPF,Delta9-tetrahydrocannabinol,Hydrophobic,94,PHE,A,3.47
+Cnr2-6KPF,6KPF,Delta9-tetrahydrocannabinol,Hydrophobic,94,PHE,A,3.72
+Cnr2-6KPF,6KPF,Delta9-tetrahydrocannabinol,Hydrophobic,110,ILE,A,3.69
+Cnr2-6KPF,6KPF,Delta9-tetrahydrocannabinol,Hydrophobic,113,VAL,A,3.39
+Cnr2-6KPF,6KPF,Delta9-tetrahydrocannabinol,Hydrophobic,184,PRO,A,3.63
+Cnr2-6KPF,6KPF,Delta9-tetrahydrocannabinol,Hydrophobic,194,TRP,A,3.67
+Cnr2-6KPF,6KPF,Delta9-tetrahydrocannabinol,Hydrophobic,194,TRP,A,3.75
+Cnr2-6KPF,6KPF,Delta9-tetrahydrocannabinol,Hydrophobic,91,PHE,A,3.92
+Cnr2-6KPF,6KPF,Delta9-tetrahydrocannabinol,Hydrophobic,183,PHE,A,3.67
+Cnr2-6KPF,6KPF,Delta9-tetrahydrocannabinol,Hydrogen bond,285,SER,A,2.7
+Pparg-2PRG,2PRG,Rosiglitazone,Hydrophobic,281,ILE,A,3.72
+Pparg-2PRG,2PRG,Rosiglitazone,Hydrophobic,327,TYR,A,4.0
+Pparg-2PRG,2PRG,Rosiglitazone,Hydrophobic,341,ILE,A,3.79
+Pparg-2PRG,2PRG,Rosiglitazone,Hydrogen bond,286,GLN,A,2.91
+Pparg-2PRG,2PRG,Rosiglitazone,Hydrogen bond,289,SER,A,2.77
+Pparg-2PRG,2PRG,Rosiglitazone,Hydrogen bond,473,TYR,A,3.04
+Pparg-2PRG,2PRG,Rotenone,Hydrophobic,326,ILE,A,3.41
+Pparg-2PRG,2PRG,Rotenone,Hydrophobic,330,LEU,A,3.67
+Pparg-2PRG,2PRG,Rotenone,Hydrophobic,341,ILE,A,3.68
+Pparg-2PRG,2PRG,Rotenone,Hydrophobic,288,ARG,A,3.11
+Pparg-2PRG,2PRG,Rotenone,Hydrophobic,327,TYR,A,3.81
+Pparg-2PRG,2PRG,Rotenone,Hydrogen bond,342,SER,A,2.99
+Pparg-2PRG,2PRG,Cannabidiol,Hydrophobic,288,ARG,A,3.78
+Pparg-2PRG,2PRG,Cannabidiol,Hydrophobic,339,VAL,A,3.86
+Pparg-2PRG,2PRG,Cannabidiol,Hydrophobic,353,LEU,A,3.83
+Pparg-2PRG,2PRG,Cannabidiol,Hydrophobic,339,VAL,A,3.73
+Pparg-2PRG,2PRG,Cannabidiol,Hydrogen bond,342,SER,A,2.98
+Pparg-2PRG,2PRG,Cannabidiol,Hydrogen bond,343,GLU,A,3.85
+Pparg-2PRG,2PRG,Delta9-tetrahydrocannabinol,Hydrophobic,326,ILE,A,3.89
+Pparg-2PRG,2PRG,Delta9-tetrahydrocannabinol,Hydrophobic,327,TYR,A,3.92
+Pparg-2PRG,2PRG,Delta9-tetrahydrocannabinol,Hydrophobic,333,LEU,A,3.47
+Pparg-2PRG,2PRG,Delta9-tetrahydrocannabinol,Hydrophobic,339,VAL,A,3.69
+Pparg-2PRG,2PRG,Delta9-tetrahydrocannabinol,Hydrophobic,341,ILE,A,3.82
+Pparg-2PRG,2PRG,Delta9-tetrahydrocannabinol,Hydrophobic,286,GLN,A,3.57
+Pparg-2PRG,2PRG,Delta9-tetrahydrocannabinol,Hydrophobic,288,ARG,A,3.46
+Pparg-2PRG,2PRG,Delta9-tetrahydrocannabinol,Hydrophobic,330,LEU,A,3.14
+Pparg-7AWC,7AWC,Rosiglitazone,Hydrogen bond,473,TYR,A,2.72
+Pparg-7AWC,7AWC,Rotenone,Hydrophobic,280,ARG,A,3.76
+Pparg-7AWC,7AWC,Rotenone,Hydrophobic,341,ILE,A,3.83
+Pparg-7AWC,7AWC,Rotenone,Hydrophobic,353,LEU,A,3.81
+Pparg-7AWC,7AWC,Rotenone,Hydrophobic,341,ILE,A,3.58
+Pparg-7AWC,7AWC,Cannabidiol,Hydrophobic,255,LEU,A,3.71
+Pparg-7AWC,7AWC,Cannabidiol,Hydrophobic,288,ARG,A,3.93
+Pparg-7AWC,7AWC,Cannabidiol,Hydrophobic,288,ARG,A,3.59
+Pparg-7AWC,7AWC,Cannabidiol,Hydrophobic,330,LEU,A,3.94
+Pparg-7AWC,7AWC,Cannabidiol,Hydrophobic,341,ILE,A,3.51
+Pparg-7AWC,7AWC,Cannabidiol,Hydrophobic,339,VAL,A,3.67
+Pparg-7AWC,7AWC,Cannabidiol,Hydrophobic,341,ILE,A,3.62
+Pparg-7AWC,7AWC,Cannabidiol,Hydrogen bond,342,SER,A,3.37
+Pparg-7AWC,7AWC,Cannabidiol,Hydrogen bond,285,CYS,A,3.31
+Pparg-7AWC,7AWC,Delta9-tetrahydrocannabinol,Hydrophobic,262,ILE,A,3.88
+Pparg-7AWC,7AWC,Delta9-tetrahydrocannabinol,Hydrophobic,262,ILE,A,3.94
+Pparg-7AWC,7AWC,Delta9-tetrahydrocannabinol,Hydrophobic,341,ILE,A,3.81
+Pparg-7AWC,7AWC,Delta9-tetrahydrocannabinol,Hydrophobic,341,ILE,A,3.64
+Cyp3a4-3UA1,3UA1,Bromoergocryptine,Hydrophobic,57,PHE,A,3.57
+Cyp3a4-3UA1,3UA1,Bromoergocryptine,Hydrophobic,108,PHE,A,3.91
+Cyp3a4-3UA1,3UA1,Bromoergocryptine,Hydrophobic,120,ILE,A,3.43
+Cyp3a4-3UA1,3UA1,Bromoergocryptine,Hydrophobic,215,PHE,A,3.99
+Cyp3a4-3UA1,3UA1,Bromoergocryptine,Hydrophobic,304,PHE,A,3.29
+Cyp3a4-3UA1,3UA1,Bromoergocryptine,Hydrophobic,309,THR,A,3.91
+Cyp3a4-3UA1,3UA1,Bromoergocryptine,Hydrophobic,370,ALA,A,3.31
+Cyp3a4-3UA1,3UA1,Bromoergocryptine,Hydrophobic,106,ARG,A,3.68
+Cyp3a4-3UA1,3UA1,Bromoergocryptine,Hydrophobic,108,PHE,A,3.75
+Cyp3a4-3UA1,3UA1,Bromoergocryptine,Hydrophobic,215,PHE,A,3.84
+Cyp3a4-3UA1,3UA1,Bromoergocryptine,Hydrophobic,215,PHE,A,3.63
+Cyp3a4-3UA1,3UA1,Bromoergocryptine,Hydrogen bond,224,THR,A,3.08
+Cyp3a4-3UA1,3UA1,Bromoergocryptine,Salt bridge,212,ARG,A,4.92
+Cyp3a4-3UA1,3UA1,Bromoergocryptine,Salt bridge,374,GLU,A,4.66
+Cyp3a4-3UA1,3UA1,Bromoergocryptine,pi-Cation,106,ARG,A,3.95
+Cyp3a4-3UA1,3UA1,Rotenone,Hydrophobic,76,ASP,A,3.56
+Cyp3a4-3UA1,3UA1,Rotenone,Hydrophobic,108,PHE,A,3.61
+Cyp3a4-3UA1,3UA1,Rotenone,Hydrophobic,215,PHE,A,3.63
+Cyp3a4-3UA1,3UA1,Rotenone,Hydrophobic,215,PHE,A,3.64
+Cyp3a4-3UA1,3UA1,Rotenone,Hydrophobic,216,LEU,A,3.59
+Cyp3a4-3UA1,3UA1,Rotenone,Hydrophobic,224,THR,A,3.56
+Cyp3a4-3UA1,3UA1,Rotenone,Hydrophobic,106,ARG,A,3.6
+Cyp3a4-3UA1,3UA1,Rotenone,Hydrogen bond,212,ARG,A,3.77
+Cyp3a4-3UA1,3UA1,Rotenone,pi-Stacking,215,PHE,A,3.92
+Cyp3a4-3UA1,3UA1,Rotenone,pi-Cation,106,ARG,A,4.63
+Cyp3a4-3UA1,3UA1,Cannabidiol,Hydrophobic,50,ILE,A,3.94
+Cyp3a4-3UA1,3UA1,Cannabidiol,Hydrophobic,53,TYR,A,3.68
+Cyp3a4-3UA1,3UA1,Cannabidiol,Hydrophobic,57,PHE,A,3.76
+Cyp3a4-3UA1,3UA1,Cannabidiol,Hydrophobic,57,PHE,A,3.74
+Cyp3a4-3UA1,3UA1,Cannabidiol,Hydrophobic,108,PHE,A,3.61
+Cyp3a4-3UA1,3UA1,Cannabidiol,Hydrophobic,108,PHE,A,3.66
+Cyp3a4-3UA1,3UA1,Cannabidiol,Hydrophobic,108,PHE,A,3.9
+Cyp3a4-3UA1,3UA1,Cannabidiol,Hydrophobic,215,PHE,A,3.99
+Cyp3a4-3UA1,3UA1,Cannabidiol,Hydrophobic,221,LEU,A,3.53
+Cyp3a4-3UA1,3UA1,Cannabidiol,Hydrophobic,224,THR,A,3.88
+Cyp3a4-3UA1,3UA1,Cannabidiol,Hydrophobic,374,GLU,A,3.52
+Cyp3a4-3UA1,3UA1,Cannabidiol,Hydrophobic,106,ARG,A,3.72
+Cyp3a4-3UA1,3UA1,Cannabidiol,Hydrophobic,215,PHE,A,3.75
+Cyp3a4-3UA1,3UA1,Cannabidiol,Hydrophobic,215,PHE,A,3.49
+Cyp3a4-3UA1,3UA1,Cannabidiol,Hydrophobic,216,LEU,A,3.84
+Cyp3a4-3UA1,3UA1,Cannabidiol,pi-Stacking,215,PHE,A,3.84
+Cyp3a4-3UA1,3UA1,Cannabidiol,pi-Cation,106,ARG,A,4.46
+Cyp3a4-3UA1,3UA1,Delta9-tetrahydrocannabinol,Hydrophobic,79,GLN,A,3.85
+Cyp3a4-3UA1,3UA1,Delta9-tetrahydrocannabinol,Hydrophobic,79,GLN,A,3.76
+Cyp3a4-3UA1,3UA1,Delta9-tetrahydrocannabinol,Hydrophobic,215,PHE,A,3.5
+Cyp3a4-3UA1,3UA1,Delta9-tetrahydrocannabinol,Hydrophobic,215,PHE,A,3.43
+Cyp3a4-3UA1,3UA1,Delta9-tetrahydrocannabinol,Hydrophobic,215,PHE,A,3.71
+Cyp3a4-3UA1,3UA1,Delta9-tetrahydrocannabinol,Hydrophobic,215,PHE,A,3.73
+Cyp3a4-3UA1,3UA1,Delta9-tetrahydrocannabinol,Hydrophobic,224,THR,A,3.62
+Cyp3a4-3UA1,3UA1,Delta9-tetrahydrocannabinol,Hydrophobic,106,ARG,A,3.67
+Cyp3a4-3UA1,3UA1,Delta9-tetrahydrocannabinol,Hydrophobic,108,PHE,A,3.56
+Cyp3a4-3UA1,3UA1,Delta9-tetrahydrocannabinol,Hydrophobic,215,PHE,A,3.72
+Cyp3a4-3UA1,3UA1,Delta9-tetrahydrocannabinol,Hydrophobic,227,PRO,A,3.43
+Cyp3a4-3UA1,3UA1,Delta9-tetrahydrocannabinol,Hydrogen bond,109,GLY,A,3.12
+Cyp3a4-3UA1,3UA1,Delta9-tetrahydrocannabinol,Hydrogen bond,106,ARG,A,3.01
+Cyp3a4-9PLJ,9PLJ,THC,Hydrophobic,106,ARG,A,3.7
+Cyp3a4-9PLJ,9PLJ,THC,Hydrophobic,108,PHE,A,3.72
+Cyp3a4-9PLJ,9PLJ,THC,Hydrophobic,370,ALA,A,3.61
+Cyp3a4-9PLJ,9PLJ,THC,Hydrophobic,108,PHE,A,3.62
+Cyp3a4-9PLJ,9PLJ,Rotenone,Hydrophobic,57,PHE,A,3.59
+Cyp3a4-9PLJ,9PLJ,Rotenone,Hydrophobic,215,PHE,A,4.0
+Cyp3a4-9PLJ,9PLJ,Rotenone,Hydrophobic,57,PHE,A,3.61
+Cyp3a4-9PLJ,9PLJ,Rotenone,Hydrophobic,106,ARG,A,3.61
+Cyp3a4-9PLJ,9PLJ,Rotenone,Hydrophobic,108,PHE,A,3.41
+Cyp3a4-9PLJ,9PLJ,Rotenone,Hydrophobic,215,PHE,A,3.64
+Cyp3a4-9PLJ,9PLJ,Rotenone,Hydrogen bond,212,ARG,A,3.24
+Cyp3a4-9PLJ,9PLJ,Rotenone,Hydrogen bond,212,ARG,A,3.06
+Cyp3a4-9PLJ,9PLJ,Rotenone,Hydrogen bond,106,ARG,A,3.66
+Cyp3a4-9PLJ,9PLJ,Rotenone,pi-Stacking,215,PHE,A,4.6
+Cyp3a4-9PLJ,9PLJ,Cannabidiol,Hydrophobic,57,PHE,A,3.79
+Cyp3a4-9PLJ,9PLJ,Cannabidiol,Hydrophobic,108,PHE,A,3.72
+Cyp3a4-9PLJ,9PLJ,Cannabidiol,Hydrophobic,215,PHE,A,3.92
+Cyp3a4-9PLJ,9PLJ,Cannabidiol,Hydrophobic,215,PHE,A,3.79
+Cyp3a4-9PLJ,9PLJ,Cannabidiol,Hydrophobic,215,PHE,A,3.93
+Cyp3a4-9PLJ,9PLJ,Cannabidiol,Hydrophobic,216,LEU,A,3.88
+Cyp3a4-9PLJ,9PLJ,Cannabidiol,Hydrophobic,221,LEU,A,3.35
+Cyp3a4-9PLJ,9PLJ,Cannabidiol,Hydrophobic,374,GLU,A,4.0
+Cyp3a4-9PLJ,9PLJ,Cannabidiol,Hydrophobic,53,TYR,A,3.38
+Cyp3a4-9PLJ,9PLJ,Cannabidiol,Hydrophobic,108,PHE,A,3.71
+Cyp3a4-9PLJ,9PLJ,Cannabidiol,Hydrogen bond,106,ARG,A,2.88
+Cyp3a4-9PLJ,9PLJ,Cannabidiol,pi-Stacking,215,PHE,A,3.92
+Cyp3a4-9PLJ,9PLJ,Delta9-tetrahydrocannabinol,Hydrophobic,57,PHE,A,3.72
+Cyp3a4-9PLJ,9PLJ,Delta9-tetrahydrocannabinol,Hydrophobic,57,PHE,A,3.65
+Cyp3a4-9PLJ,9PLJ,Delta9-tetrahydrocannabinol,Hydrophobic,108,PHE,A,3.84
+Cyp3a4-9PLJ,9PLJ,Delta9-tetrahydrocannabinol,Hydrophobic,108,PHE,A,3.67
+Cyp3a4-9PLJ,9PLJ,Delta9-tetrahydrocannabinol,Hydrophobic,213,PHE,A,3.93
+Cyp3a4-9PLJ,9PLJ,Delta9-tetrahydrocannabinol,Hydrophobic,215,PHE,A,3.65
+Cyp3a4-9PLJ,9PLJ,Delta9-tetrahydrocannabinol,Hydrophobic,304,PHE,A,3.81
+Cyp3a4-9PLJ,9PLJ,Delta9-tetrahydrocannabinol,Hydrophobic,215,PHE,A,3.71
+Cyp3a4-9PLJ,9PLJ,Delta9-tetrahydrocannabinol,Hydrophobic,215,PHE,A,3.72
+Cyp3a4-9PLJ,9PLJ,Delta9-tetrahydrocannabinol,Hydrophobic,304,PHE,A,3.7
+Cyp3a4-9PLJ,9PLJ,Delta9-tetrahydrocannabinol,Hydrogen bond,106,ARG,A,4.07
+Cyp3a4-9PLJ,9PLJ,Delta9-tetrahydrocannabinol,Hydrogen bond,374,GLU,A,3.29
+Fabp1-6MP4,6MP4,THC,Hydrophobic,18,PHE,A,3.49
+Fabp1-6MP4,6MP4,THC,Hydrophobic,50,PHE,A,3.58
+Fabp1-6MP4,6MP4,THC,Hydrophobic,52,ILE,A,3.5
+Fabp1-6MP4,6MP4,THC,Hydrophobic,54,ALA,A,3.49
+Fabp1-6MP4,6MP4,THC,Hydrophobic,63,PHE,A,3.9
+Fabp1-6MP4,6MP4,THC,Hydrophobic,93,THR,A,3.98
+Fabp1-6MP4,6MP4,THC,Hydrophobic,120,PHE,A,3.73
+Fabp1-6MP4,6MP4,THC,Hydrophobic,74,MET,A,3.46
+Fabp1-6MP4,6MP4,THC,Hydrogen bond,111,ASN,A,3.36
+Fabp1-6MP4,6MP4,THC,Hydrogen bond,61,ASN,A,4.05
+Fabp1-6MP4,6MP4,Rotenone,Hydrophobic,52,ILE,A,3.39
+Fabp1-6MP4,6MP4,Rotenone,Hydrophobic,63,PHE,A,3.7
+Fabp1-6MP4,6MP4,Rotenone,Hydrophobic,93,THR,A,3.3
+Fabp1-6MP4,6MP4,Rotenone,Hydrophobic,95,PHE,A,3.45
+Fabp1-6MP4,6MP4,Rotenone,Hydrophobic,50,PHE,A,3.45
+Fabp1-6MP4,6MP4,Rotenone,Hydrogen bond,74,MET,A,4.03
+Fabp1-6MP4,6MP4,Rotenone,Hydrogen bond,102,THR,A,2.86
+Fabp1-6MP4,6MP4,Cannabidiol,Hydrophobic,50,PHE,A,3.95
+Fabp1-6MP4,6MP4,Cannabidiol,Hydrophobic,50,PHE,A,3.85
+Fabp1-6MP4,6MP4,Cannabidiol,Hydrophobic,50,PHE,A,3.76
+Fabp1-6MP4,6MP4,Cannabidiol,Hydrophobic,52,ILE,A,3.98
+Fabp1-6MP4,6MP4,Cannabidiol,Hydrophobic,52,ILE,A,3.69
+Fabp1-6MP4,6MP4,Cannabidiol,Hydrophobic,63,PHE,A,3.88
+Fabp1-6MP4,6MP4,Cannabidiol,Hydrophobic,83,VAL,A,3.79
+Fabp1-6MP4,6MP4,Cannabidiol,Hydrophobic,91,LEU,A,3.81
+Fabp1-6MP4,6MP4,Cannabidiol,Hydrophobic,93,THR,A,3.37
+Fabp1-6MP4,6MP4,Cannabidiol,Hydrophobic,102,THR,A,3.7
+Fabp1-6MP4,6MP4,Cannabidiol,Hydrophobic,50,PHE,A,3.75
+Fabp1-6MP4,6MP4,Cannabidiol,Hydrophobic,59,ILE,A,3.59
+Fabp1-6MP4,6MP4,Cannabidiol,Hydrophobic,74,MET,A,3.77
+Fabp1-6MP4,6MP4,Cannabidiol,Hydrogen bond,111,ASN,A,3.84
+Fabp1-6MP4,6MP4,Delta9-tetrahydrocannabinol,Hydrophobic,7,TYR,A,3.92
+Fabp1-6MP4,6MP4,Delta9-tetrahydrocannabinol,Hydrophobic,41,ILE,A,3.33
+Fabp1-6MP4,6MP4,Delta9-tetrahydrocannabinol,Hydrophobic,50,PHE,A,3.9
+Fabp1-6MP4,6MP4,Delta9-tetrahydrocannabinol,Hydrophobic,50,PHE,A,3.75
+Fabp1-6MP4,6MP4,Delta9-tetrahydrocannabinol,Hydrophobic,52,ILE,A,3.45
+Fabp1-6MP4,6MP4,Delta9-tetrahydrocannabinol,Hydrophobic,63,PHE,A,3.73
+Fabp1-6MP4,6MP4,Delta9-tetrahydrocannabinol,Hydrophobic,71,LEU,A,3.83
+Fabp1-6MP4,6MP4,Delta9-tetrahydrocannabinol,Hydrophobic,83,VAL,A,3.29
+Fabp1-6MP4,6MP4,Delta9-tetrahydrocannabinol,Hydrophobic,109,ILE,A,3.24
+Fabp1-6MP4,6MP4,Delta9-tetrahydrocannabinol,Hydrophobic,111,ASN,A,3.94
+Fabp1-6MP4,6MP4,Delta9-tetrahydrocannabinol,Hydrophobic,122,ARG,A,3.88
+Fabp1-6MP4,6MP4,Delta9-tetrahydrocannabinol,Hydrophobic,52,ILE,A,3.91
+Fabp1-6MP4,6MP4,Delta9-tetrahydrocannabinol,Hydrophobic,102,THR,A,3.75
+Fabp1-6MP4,6MP4,Delta9-tetrahydrocannabinol,Hydrogen bond,111,ASN,A,2.86
+Gstp1-3DGQ,3DGQ,Ethacrynic acid,Hydrophobic,7,TYR,A,3.76
+Gstp1-3DGQ,3DGQ,Ethacrynic acid,Hydrophobic,13,ARG,A,3.93
+Gstp1-3DGQ,3DGQ,Ethacrynic acid,Hydrophobic,13,ARG,A,3.75
+Gstp1-3DGQ,3DGQ,Ethacrynic acid,Hydrophobic,104,ILE,A,3.33
+Gstp1-3DGQ,3DGQ,Ethacrynic acid,Hydrogen bond,13,ARG,A,2.67
+Gstp1-3DGQ,3DGQ,Ethacrynic acid,Hydrogen bond,13,ARG,A,3.87
+Gstp1-3DGQ,3DGQ,Ethacrynic acid,pi-Stacking,108,TYR,A,4.96
+Gstp1-3DGQ,3DGQ,Rotenone,Hydrophobic,8,PHE,A,3.53
+Gstp1-3DGQ,3DGQ,Rotenone,Hydrophobic,8,PHE,A,3.76
+Gstp1-3DGQ,3DGQ,Rotenone,Hydrophobic,10,VAL,A,3.67
+Gstp1-3DGQ,3DGQ,Rotenone,Hydrophobic,35,VAL,A,3.62
+Gstp1-3DGQ,3DGQ,Rotenone,Hydrophobic,104,ILE,A,3.96
+Gstp1-3DGQ,3DGQ,Rotenone,Hydrogen bond,108,TYR,A,3.36
+Gstp1-3DGQ,3DGQ,Rotenone,Hydrogen bond,7,TYR,A,2.96
+Gstp1-3DGQ,3DGQ,Rotenone,pi-Stacking,108,TYR,A,4.06
+Gstp1-3DGQ,3DGQ,Rotenone,pi-Cation,13,ARG,A,5.24
+Gstp1-3DGQ,3DGQ,Cannabidiol,Hydrophobic,7,TYR,A,3.94
+Gstp1-3DGQ,3DGQ,Cannabidiol,Hydrophobic,8,PHE,A,3.73
+Gstp1-3DGQ,3DGQ,Cannabidiol,Hydrophobic,13,ARG,A,3.92
+Gstp1-3DGQ,3DGQ,Cannabidiol,Hydrophobic,51,GLN,A,3.77
+Gstp1-3DGQ,3DGQ,Cannabidiol,Hydrophobic,104,ILE,A,3.64
+Gstp1-3DGQ,3DGQ,Cannabidiol,Hydrophobic,9,PRO,A,3.88
+Gstp1-3DGQ,3DGQ,Cannabidiol,Hydrophobic,10,VAL,A,3.73
+Gstp1-3DGQ,3DGQ,Cannabidiol,Hydrophobic,35,VAL,A,3.7
+Gstp1-3DGQ,3DGQ,Cannabidiol,Hydrogen bond,7,TYR,A,3.67
+Gstp1-3DGQ,3DGQ,Cannabidiol,Hydrogen bond,108,TYR,A,3.1
+Gstp1-3DGQ,3DGQ,Cannabidiol,pi-Stacking,8,PHE,A,3.97
+Gstp1-3DGQ,3DGQ,Delta9-tetrahydrocannabinol,Hydrophobic,8,PHE,A,3.93
+Gstp1-3DGQ,3DGQ,Delta9-tetrahydrocannabinol,Hydrophobic,8,PHE,A,3.65
+Gstp1-3DGQ,3DGQ,Delta9-tetrahydrocannabinol,Hydrophobic,10,VAL,A,3.95
+Gstp1-3DGQ,3DGQ,Delta9-tetrahydrocannabinol,Hydrophobic,13,ARG,A,3.76
+Gstp1-3DGQ,3DGQ,Delta9-tetrahydrocannabinol,Hydrophobic,103,TYR,A,3.74
+Gstp1-3DGQ,3DGQ,Delta9-tetrahydrocannabinol,Hydrophobic,104,ILE,A,3.65
+Gstp1-3DGQ,3DGQ,Delta9-tetrahydrocannabinol,Hydrophobic,161,ILE,A,3.9
+Gstp1-3DGQ,3DGQ,Delta9-tetrahydrocannabinol,Hydrophobic,8,PHE,A,3.35
+Gstp1-3DGQ,3DGQ,Delta9-tetrahydrocannabinol,Hydrophobic,104,ILE,A,3.57
+Gstp1-3DGQ,3DGQ,Delta9-tetrahydrocannabinol,Hydrophobic,108,TYR,A,3.67
+Gstp1-3DGQ,3DGQ,Delta9-tetrahydrocannabinol,Hydrogen bond,7,TYR,A,2.97
+Gstp1-5J41,5J41,Piperlongumine hydrolysis product,Hydrophobic,108,TYR,A,3.75
+Gstp1-5J41,5J41,Piperlongumine hydrolysis product,Salt bridge,13,ARG,A,4.69
+Gstp1-5J41,5J41,Piperlongumine hydrolysis product,pi-Stacking,108,TYR,A,4.19
+Gstp1-5J41,5J41,Rotenone,Hydrophobic,8,PHE,A,3.7
+Gstp1-5J41,5J41,Rotenone,Hydrophobic,8,PHE,A,3.74
+Gstp1-5J41,5J41,Rotenone,Hydrophobic,10,VAL,A,3.54
+Gstp1-5J41,5J41,Rotenone,Hydrophobic,35,VAL,A,3.61
+Gstp1-5J41,5J41,Rotenone,Hydrophobic,108,TYR,A,3.85
+Gstp1-5J41,5J41,Rotenone,Hydrogen bond,51,GLN,A,3.3
+Gstp1-5J41,5J41,Cannabidiol,Hydrophobic,8,PHE,A,3.75
+Gstp1-5J41,5J41,Cannabidiol,Hydrophobic,8,PHE,A,3.59
+Gstp1-5J41,5J41,Cannabidiol,Hydrophobic,10,VAL,A,3.7
+Gstp1-5J41,5J41,Cannabidiol,Hydrophobic,35,VAL,A,3.66
+Gstp1-5J41,5J41,Cannabidiol,Hydrophobic,109,THR,A,3.88
+Gstp1-5J41,5J41,Cannabidiol,Hydrophobic,8,PHE,A,3.53
+Gstp1-5J41,5J41,Cannabidiol,Hydrophobic,104,ILE,A,3.73
+Gstp1-5J41,5J41,Cannabidiol,Hydrophobic,108,TYR,A,3.62
+Gstp1-5J41,5J41,Cannabidiol,Hydrophobic,108,TYR,A,3.57
+Gstp1-5J41,5J41,Cannabidiol,Hydrogen bond,108,TYR,A,2.98
+Gstp1-5J41,5J41,Cannabidiol,Hydrogen bond,108,TYR,A,2.98
+Gstp1-5J41,5J41,Delta9-tetrahydrocannabinol,Hydrophobic,8,PHE,A,3.28
+Gstp1-5J41,5J41,Delta9-tetrahydrocannabinol,Hydrophobic,108,TYR,A,3.8
+Gstp1-5J41,5J41,Delta9-tetrahydrocannabinol,Hydrophobic,108,TYR,A,3.74
+Gstp1-5J41,5J41,Delta9-tetrahydrocannabinol,Hydrophobic,109,THR,A,3.68
+Gstp1-5J41,5J41,Delta9-tetrahydrocannabinol,Hydrophobic,8,PHE,A,3.68
+Gstp1-5J41,5J41,Delta9-tetrahydrocannabinol,Hydrophobic,35,VAL,A,3.63
+Gstp1-5J41,5J41,Delta9-tetrahydrocannabinol,Hydrophobic,108,TYR,A,3.82
+Gstp1-5J41,5J41,Delta9-tetrahydrocannabinol,Hydrogen bond,108,TYR,A,3.75
+Keap1-4L7B,4L7B,KEAP1 Kelch inhibitor,Hydrophobic,334,TYR,A,3.56
+Keap1-4L7B,4L7B,KEAP1 Kelch inhibitor,Hydrophobic,334,TYR,A,3.83
+Keap1-4L7B,4L7B,KEAP1 Kelch inhibitor,Hydrophobic,577,PHE,A,3.78
+Keap1-4L7B,4L7B,KEAP1 Kelch inhibitor,Hydrophobic,415,ARG,A,3.51
+Keap1-4L7B,4L7B,KEAP1 Kelch inhibitor,Hydrophobic,556,ALA,A,3.58
+Keap1-4L7B,4L7B,KEAP1 Kelch inhibitor,Hydrogen bond,602,SER,A,2.69
+Keap1-4L7B,4L7B,KEAP1 Kelch inhibitor,Hydrogen bond,414,ASN,A,3.39
+Keap1-4L7B,4L7B,KEAP1 Kelch inhibitor,Salt bridge,380,ARG,A,5.48
+Keap1-4L7B,4L7B,KEAP1 Kelch inhibitor,Salt bridge,415,ARG,A,3.58
+Keap1-4L7B,4L7B,KEAP1 Kelch inhibitor,pi-Stacking,572,TYR,A,4.03
+Keap1-4L7B,4L7B,KEAP1 Kelch inhibitor,pi-Stacking,572,TYR,A,4.02
+Keap1-4L7B,4L7B,Rotenone,Hydrophobic,334,TYR,A,3.99
+Keap1-4L7B,4L7B,Rotenone,Hydrophobic,525,TYR,A,3.78
+Keap1-4L7B,4L7B,Rotenone,Hydrophobic,525,TYR,A,3.81
+Keap1-4L7B,4L7B,Rotenone,Hydrophobic,556,ALA,A,3.91
+Keap1-4L7B,4L7B,Rotenone,Hydrophobic,577,PHE,A,3.99
+Keap1-4L7B,4L7B,Rotenone,Hydrophobic,572,TYR,A,3.43
+Keap1-4L7B,4L7B,Rotenone,Hydrophobic,572,TYR,A,3.62
+Keap1-4L7B,4L7B,Rotenone,Hydrogen bond,387,ASN,B,4.03
+Keap1-4L7B,4L7B,Rotenone,Hydrogen bond,363,SER,A,2.84
+Keap1-4L7B,4L7B,Rotenone,Hydrogen bond,602,SER,A,2.79
+Keap1-4L7B,4L7B,Rotenone,pi-Stacking,334,TYR,A,3.86
+Keap1-4L7B,4L7B,Cannabidiol,Hydrophobic,334,TYR,A,3.86
+Keap1-4L7B,4L7B,Cannabidiol,Hydrophobic,334,TYR,A,3.57
+Keap1-4L7B,4L7B,Cannabidiol,Hydrophobic,415,ARG,A,3.91
+Keap1-4L7B,4L7B,Cannabidiol,Hydrophobic,572,TYR,A,3.72
+Keap1-4L7B,4L7B,Cannabidiol,Hydrophobic,577,PHE,A,3.94
+Keap1-4L7B,4L7B,Cannabidiol,Hydrophobic,415,ARG,A,3.69
+Keap1-4L7B,4L7B,Cannabidiol,Hydrophobic,556,ALA,A,3.67
+Keap1-4L7B,4L7B,Cannabidiol,Hydrogen bond,364,GLY,A,3.3
+Keap1-4L7B,4L7B,Cannabidiol,Hydrogen bond,415,ARG,A,3.63
+Keap1-4L7B,4L7B,Delta9-tetrahydrocannabinol,Hydrophobic,384,PRO,B,3.7
+Keap1-4L7B,4L7B,Delta9-tetrahydrocannabinol,Hydrophobic,336,ARG,A,3.65
+Keap1-4L7B,4L7B,Delta9-tetrahydrocannabinol,Hydrophobic,525,TYR,A,3.72
+Keap1-4L7B,4L7B,Delta9-tetrahydrocannabinol,Hydrophobic,572,TYR,A,3.82
+Keap1-4L7B,4L7B,Delta9-tetrahydrocannabinol,Hydrophobic,572,TYR,A,3.98
+Keap1-4L7B,4L7B,Delta9-tetrahydrocannabinol,Hydrophobic,577,PHE,A,3.49
+Keap1-4L7B,4L7B,Delta9-tetrahydrocannabinol,Hydrophobic,334,TYR,A,3.64
+Keap1-4L7B,4L7B,Delta9-tetrahydrocannabinol,Hydrophobic,572,TYR,A,3.57
+Keap1-4L7B,4L7B,Delta9-tetrahydrocannabinol,Hydrophobic,577,PHE,A,3.3
+Keap1-4L7B,4L7B,Delta9-tetrahydrocannabinol,Hydrogen bond,602,SER,A,3.35
+Nos2-3E7M,3E7M,AR-C95791,Hydrophobic,346,VAL,A,3.93
+Nos2-3E7M,3E7M,AR-C95791,Hydrophobic,363,PHE,A,3.74
+Nos2-3E7M,3E7M,AR-C95791,Hydrogen bond,367,TYR,A,3.77
+Nos2-3E7M,3E7M,AR-C95791,Hydrogen bond,371,GLU,A,2.8
+Nos2-3E7M,3E7M,Rotenone,Hydrophobic,485,TYR,A,3.71
+Nos2-3E7M,3E7M,Rotenone,Hydrogen bond,260,ARG,A,3.42
+Nos2-3E7M,3E7M,Rotenone,Hydrogen bond,382,ARG,A,3.44
+Nos2-3E7M,3E7M,Rotenone,Hydrogen bond,382,ARG,A,4.03
+Nos2-3E7M,3E7M,Cannabidiol,Hydrophobic,371,GLU,A,3.91
+Nos2-3E7M,3E7M,Cannabidiol,Hydrophobic,346,VAL,A,3.69
+Nos2-3E7M,3E7M,Cannabidiol,Hydrophobic,375,ARG,A,3.24
+Nos2-3E7M,3E7M,Cannabidiol,Hydrogen bond,257,GLN,A,3.69
+Nos2-3E7M,3E7M,Delta9-tetrahydrocannabinol,Hydrophobic,257,GLN,A,3.54
+Nos2-3E7M,3E7M,Delta9-tetrahydrocannabinol,Hydrophobic,363,PHE,A,3.62
+Nos2-3E7M,3E7M,Delta9-tetrahydrocannabinol,Hydrophobic,367,TYR,A,3.84
+Nos2-3E7M,3E7M,Delta9-tetrahydrocannabinol,Hydrophobic,346,VAL,A,3.41
+Nos2-3E7M,3E7M,Delta9-tetrahydrocannabinol,Hydrogen bond,257,GLN,A,3.55
+Nos2-3E7M,3E7M,Delta9-tetrahydrocannabinol,Hydrogen bond,367,TYR,A,3.97
+Nos2-3E7G,3E7G,AR-C95791,Hydrophobic,350,PRO,A,3.9
+Nos2-3E7G,3E7G,AR-C95791,Hydrophobic,369,PHE,A,3.7
+Nos2-3E7G,3E7G,AR-C95791,Hydrogen bond,347,TYR,A,2.86
+Nos2-3E7G,3E7G,AR-C95791,Hydrogen bond,373,TYR,A,3.82
+Nos2-3E7G,3E7G,AR-C95791,Hydrogen bond,377,GLU,A,2.75
+Nos2-3E7G,3E7G,Rotenone,Hydrophobic,262,ALA,A,3.57
+Nos2-3E7G,3E7G,Rotenone,Hydrophobic,263,GLN,A,3.68
+Nos2-3E7G,3E7G,Rotenone,Hydrophobic,282,ALA,A,3.88
+Nos2-3E7G,3E7G,Rotenone,Hydrogen bond,263,GLN,A,3.05
+Nos2-3E7G,3E7G,Rotenone,Hydrogen bond,373,TYR,A,3.18
+Nos2-3E7G,3E7G,Rotenone,Hydrogen bond,266,ARG,A,3.55
+Nos2-3E7G,3E7G,Rotenone,Hydrogen bond,266,ARG,A,3.61
+Nos2-3E7G,3E7G,Cannabidiol,Hydrophobic,373,TYR,A,3.91
+Nos2-3E7G,3E7G,Cannabidiol,Hydrophobic,350,PRO,A,3.71
+Nos2-3E7G,3E7G,Cannabidiol,Hydrophobic,352,VAL,A,3.63
+Nos2-3E7G,3E7G,Cannabidiol,Hydrophobic,381,ARG,A,3.39
+Nos2-3E7G,3E7G,Cannabidiol,Hydrogen bond,263,GLN,A,3.79
+Nos2-3E7G,3E7G,Cannabidiol,Hydrogen bond,373,TYR,A,3.2
+Nos2-3E7G,3E7G,Delta9-tetrahydrocannabinol,Hydrophobic,263,GLN,A,3.7
+Nos2-3E7G,3E7G,Delta9-tetrahydrocannabinol,Hydrophobic,369,PHE,A,3.71
+Nos2-3E7G,3E7G,Delta9-tetrahydrocannabinol,Hydrophobic,373,TYR,A,3.87
+Nos2-3E7G,3E7G,Delta9-tetrahydrocannabinol,Hydrophobic,352,VAL,A,3.32
+Nos2-3E7G,3E7G,Delta9-tetrahydrocannabinol,Hydrogen bond,263,GLN,A,3.83
+Nos2-3E7G,3E7G,Delta9-tetrahydrocannabinol,Hydrogen bond,373,TYR,A,3.9
+Nr3c1-3MNE,3MNE,Dexamethasone,Hydrophobic,569,LEU,A,3.78
+Nr3c1-3MNE,3MNE,Dexamethasone,Hydrophobic,606,TRP,A,3.91
+Nr3c1-3MNE,3MNE,Dexamethasone,Hydrophobic,648,GLN,A,3.6
+Nr3c1-3MNE,3MNE,Dexamethasone,Hydrophobic,738,LEU,A,3.93
+Nr3c1-3MNE,3MNE,Dexamethasone,Hydrophobic,610,MET,A,3.76
+Nr3c1-3MNE,3MNE,Dexamethasone,Hydrophobic,741,TYR,A,3.36
+Nr3c1-3MNE,3MNE,Dexamethasone,Hydrogen bond,617,ARG,A,2.97
+Nr3c1-3MNE,3MNE,Dexamethasone,Hydrogen bond,742,CYS,A,3.29
+Nr3c1-3MNE,3MNE,Dexamethasone,Hydrogen bond,745,THR,A,2.94
+Nr3c1-3MNE,3MNE,Dexamethasone,Hydrogen bond,570,ASN,A,2.82
+Nr3c1-3MNE,3MNE,Rotenone,Hydrophobic,559,PRO,A,3.81
+Nr3c1-3MNE,3MNE,Rotenone,Hydrophobic,565,ILE,A,3.42
+Nr3c1-3MNE,3MNE,Rotenone,Hydrophobic,559,PRO,A,3.43
+Nr3c1-3MNE,3MNE,Rotenone,Hydrophobic,568,THR,A,3.48
+Nr3c1-3MNE,3MNE,Rotenone,Hydrophobic,633,LEU,A,3.55
+Nr3c1-3MNE,3MNE,Rotenone,Hydrogen bond,568,THR,A,2.9
+Nr3c1-3MNE,3MNE,Cannabidiol,Hydrophobic,569,LEU,A,3.68
+Nr3c1-3MNE,3MNE,Cannabidiol,Hydrophobic,572,LEU,A,3.3
+Nr3c1-3MNE,3MNE,Cannabidiol,Hydrophobic,611,ALA,A,3.7
+Nr3c1-3MNE,3MNE,Cannabidiol,Hydrophobic,614,LEU,A,3.31
+Nr3c1-3MNE,3MNE,Cannabidiol,Hydrophobic,755,PHE,A,3.67
+Nr3c1-3MNE,3MNE,Cannabidiol,Hydrophobic,566,MET,A,3.55
+Nr3c1-3MNE,3MNE,Cannabidiol,Hydrophobic,569,LEU,A,3.5
+Nr3c1-3MNE,3MNE,Cannabidiol,Hydrophobic,610,MET,A,3.75
+Nr3c1-3MNE,3MNE,Cannabidiol,Hydrophobic,614,LEU,A,3.59
+Nr3c1-3MNE,3MNE,Cannabidiol,Hydrophobic,629,PHE,A,3.26
+Nr3c1-3MNE,3MNE,Cannabidiol,Hydrophobic,629,PHE,A,3.23
+Nr3c1-3MNE,3MNE,Cannabidiol,Hydrogen bond,570,ASN,A,3.28
+Nr3c1-3MNE,3MNE,Delta9-tetrahydrocannabinol,Hydrophobic,606,TRP,A,2.86
+Nr3c1-3MNE,3MNE,Delta9-tetrahydrocannabinol,Hydrophobic,614,LEU,A,3.44
+Nr3c1-3MNE,3MNE,Delta9-tetrahydrocannabinol,Hydrophobic,614,LEU,A,3.91
+Nr3c1-3MNE,3MNE,Delta9-tetrahydrocannabinol,Hydrophobic,629,PHE,A,3.93
+Nr3c1-3MNE,3MNE,Delta9-tetrahydrocannabinol,Hydrophobic,759,LEU,A,3.7
+Nr3c1-3MNE,3MNE,Delta9-tetrahydrocannabinol,Hydrophobic,629,PHE,A,3.16
+Nr3c1-3MNE,3MNE,Delta9-tetrahydrocannabinol,Hydrophobic,741,TYR,A,3.12
+Nr3c1-3MNE,3MNE,Delta9-tetrahydrocannabinol,Hydrogen bond,611,ALA,A,4.08

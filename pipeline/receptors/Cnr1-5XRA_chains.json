@@ -1,0 +1,16 @@
+{
+ "A": {
+  "auth_chain": "A",
+  "desc": "Cannabinoid receptor 1,Flavodoxin,Cannabinoid receptor 1",
+  "organism": [
+   "Homo sapiens",
+   "Nitratidesulfovibrio vulgaris str. Hildenborough",
+   "Homo sapiens"
+  ],
+  "uniprot": [
+   "P00323",
+   "P21554"
+  ],
+  "main": true
+ }
+}

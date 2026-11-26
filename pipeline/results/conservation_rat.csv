@@ -1,0 +1,17 @@
+gene,pdb,organism_structure,rat_ortholog,chains_vs_rat,pocket_residues,identical,similar_or_identical,pct_identical,pct_similar,substitutions
+ComplexI-7W1Z,7W1Z,Sus scrofa,Ndufs2 Q641Y2 + Ndufs7 F7ELE5,A:Q641Y2:96%id; B:F7ELE5:96%id,22,22,22,100.0,100.0,
+ComplexI-6ZKL,6ZKL,Ovis aries,Ndufs2 Q641Y2 + Ndufs7 F7ELE5,A:F7ELE5:96%id; B:Q641Y2:96%id,23,23,23,100.0,100.0,
+Cnr1-5XRA,5XRA,Homo sapiens,P20272 (Cnr1),A:P20272:65%id,23,23,23,100.0,100.0,
+Cnr2-5ZTY,5ZTY,Homo sapiens,Q9QZN9 (Cnr2),A:Q9QZN9:55%id,22,20,21,90.9,95.5,S90N; V261A
+Cnr2-6KPF,6KPF,Homo sapiens,Q9QZN9 (Cnr2),A:Q9QZN9:86%id,24,22,23,91.7,95.8,S90N; V261A
+Pparg-2PRG,2PRG,Homo sapiens,O88275 (Pparg),A:O88275:99%id,20,20,20,100.0,100.0,
+Pparg-7AWC,7AWC,Homo sapiens,O88275 (Pparg),A:O88275:98%id,22,22,22,100.0,100.0,
+Cyp3a4-3UA1,3UA1,Homo sapiens,P04800 (Cyp3a1),A:P04800:75%id,22,15,16,68.2,72.7,F57L; P107D; I120V; T224V; T309P; A370G; M371N
+Cyp3a4-9PLJ,9PLJ,Homo sapiens,P04800 (Cyp3a1),A:P04800:75%id,14,11,11,78.6,78.6,P107D; T309P; A370G
+Fabp1-6MP4,6MP4,Homo sapiens,P02692 (Fabp1),A:P02692:77%id,23,18,21,78.3,91.3,I22M; F50L; A54Y; L91M; F120Y
+Gstp1-3DGQ,3DGQ,Homo sapiens,P04906 (Gstp1),A:P04906:86%id,9,7,8,77.8,88.9,I104G; S105T
+Gstp1-5J41,5J41,Homo sapiens,P04906 (Gstp1),A:P04906:86%id,8,7,7,87.5,87.5,I104G
+Keap1-4L7B,4L7B,Homo sapiens,P57790 (Keap1),A:P57790:95%id; B:P57790:95%id,18,18,18,100.0,100.0,
+Nos2-3E7M,3E7M,Mus musculus,Q06518 (Nos2),A:Q06518:96%id,15,15,15,100.0,100.0,
+Nos2-3E7G,3E7G,Homo sapiens,Q06518 (Nos2),A:Q06518:87%id,15,15,15,100.0,100.0,
+Nr3c1-3MNE,3MNE,Mus musculus,P06536 (Nr3c1),A:P06536:96%id,22,22,22,100.0,100.0,

@@ -1,0 +1,11 @@
+gene,pdb,ref,scoring,rmsd_neutral,rmsd_ionized,sd_ionized,best_of_20_ionized,passes_ionized
+Pparg-2PRG,2PRG,BRL,vina,6.35,6.35,0.92,1.29,False
+Pparg-2PRG,2PRG,BRL,vinardo,5.39,3.01,0.17,1.21,False
+Pparg-7AWC,7AWC,BRL,vina,5.1,1.77,0.15,1.52,True
+Pparg-7AWC,7AWC,BRL,vinardo,1.85,5.4,5.03,1.68,False
+Gstp1-3DGQ,3DGQ,EAA,vina,7.76,7.56,0.02,4.68,False
+Gstp1-3DGQ,3DGQ,EAA,vinardo,7.17,7.38,0.01,4.67,False
+Gstp1-5J41,5J41,3LF,vina,6.41,6.43,0.01,3.44,False
+Gstp1-5J41,5J41,3LF,vinardo,3.57,5.08,0.86,2.84,False
+Keap1-4L7B,4L7B,1VV,vina,5.94,5.96,0.05,5.33,False
+Keap1-4L7B,4L7B,1VV,vinardo,7.14,6.13,0.0,5.35,False

@@ -1,0 +1,101 @@
+stId,pathway,found,total,pvalue,FDR,species
+R-HSA-383280,Nuclear Receptor transcription pathway,17,86,1.1102230246251563e-16,6.394884621840903e-14,Homo sapiens
+R-HSA-9711123,Cellular response to chemical stress,22,287,1.5543122344752194e-15,4.476419235288631e-13,Homo sapiens
+R-HSA-6785807,Interleukin-4 and Interleukin-13 signaling,19,211,9.214851104388801e-15,1.7692514120426497e-12,Homo sapiens
+R-HSA-449147,Signaling by Interleukins,27,646,1.3127277043167849e-12,1.8903278942161703e-10,Homo sapiens
+R-HSA-9759194,Nuclear events mediated by NFE2L2,14,135,5.837330618874148e-12,6.71293021170527e-10,Homo sapiens
+R-HSA-2262752,Cellular responses to stress,32,1039,2.3633317525195707e-11,2.268798482418788e-09,Homo sapiens
+R-HSA-8953897,Cellular responses to stimuli,33,1166,9.742096018783286e-11,7.789640932287512e-09,Homo sapiens
+R-HSA-9755511,KEAP1-NFE2L2 pathway,14,169,1.0818945739288209e-10,7.789640932287512e-09,Homo sapiens
+R-HSA-9818027,NFE2L2 regulating anti-oxidant/detoxification enzymes,8,40,1.5582036771988326e-09,9.97250353407253e-08,Homo sapiens
+R-HSA-212436,Generic Transcription Pathway,36,1575,3.746088106382217e-09,2.1352702206378643e-07,Homo sapiens
+R-HSA-6799198,Complex I biogenesis,9,72,8.250759631067694e-09,4.290395008155201e-07,Homo sapiens
+R-HSA-5620971,Pyroptosis,7,34,1.3890487648993144e-08,6.667434071516709e-07,Homo sapiens
+R-HSA-73857,RNA Polymerase II Transcription,36,1679,1.9863477640491567e-08,8.739930161816289e-07,Homo sapiens
+R-HSA-6783783,Interleukin-10 signaling,9,86,3.721228247766106e-08,1.5257035815841036e-06,Homo sapiens
+R-HSA-74160,Gene expression (Transcription),38,1924,6.266677521349352e-08,2.3813374581127533e-06,Homo sapiens
+R-HSA-611105,Respiratory electron transport,12,200,8.212814939234647e-08,2.956613378124473e-06,Homo sapiens
+R-HSA-1280215,Cytokine Signaling in Immune system,28,1197,1.9473125656421786e-07,6.426131466619189e-06,Homo sapiens
+R-HSA-5660668,CLEC7A/inflammasome pathway,4,8,6.119394262427136e-07,1.9582061639766835e-05,Homo sapiens
+R-HSA-3299685,Detoxification of Reactive Oxygen Species,7,63,8.616927281712705e-07,2.585078184513812e-05,Homo sapiens
+R-HSA-109606,Intrinsic Pathway for Apoptosis,7,64,9.55849670303266e-07,2.6763790768491447e-05,Homo sapiens
+R-HSA-5357801,Programmed Cell Death,11,225,2.100411341965369e-06,5.671110623306497e-05,Homo sapiens
+R-HSA-5218859,Regulated Necrosis,7,76,2.9428796524122447e-06,7.557212840236804e-05,Homo sapiens
+R-HSA-448706,Interleukin-1 processing,4,12,3.0228851360947218e-06,7.557212840236804e-05,Homo sapiens
+R-HSA-1428517,Aerobic respiration and respiratory electron transport,13,361,6.736816928309963e-06,0.0001616836062794,Homo sapiens
+R-HSA-392154,Nitric oxide stimulates guanylate cyclase,5,35,1.0142639162435962e-05,0.000233280700736,Homo sapiens
+R-HSA-9707587,Regulation of HMOX1 expression and activity,3,6,1.6913287979147817e-05,0.0003720923355412,Homo sapiens
+R-HSA-111464,SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes ,3,7,2.6702521493837672e-05,0.0005340504298767,Homo sapiens
+R-HSA-111463,SMAC (DIABLO) binds to IAPs ,3,7,2.6702521493837672e-05,0.0005340504298767,Homo sapiens
+R-HSA-111471,Apoptotic factor-mediated response,4,23,3.813834495347557e-05,0.000713321547084,Homo sapiens
+R-HSA-111459,Activation of caspases through apoptosome-mediated cleavage,3,8,3.9628974838001874e-05,0.000713321547084,Homo sapiens
+R-HSA-111469,"SMAC, XIAP-regulated apoptotic response",3,8,3.9628974838001874e-05,0.000713321547084,Homo sapiens
+R-HSA-8853884,Transcriptional Regulation by VENTX,5,48,4.532842673998783e-05,0.0008159116813197,Homo sapiens
+R-HSA-9615017,"FOXO-mediated transcription of oxidative stress, metabolic and neuronal genes",5,49,4.99350583631486e-05,0.0008488959921735,Homo sapiens
+R-HSA-9818749,Regulation of NFE2L2 gene expression,3,9,5.609911275195056e-05,0.0008975858040312,Homo sapiens
+R-HSA-9660826,Purinergic signaling in leishmaniasis infection,5,54,7.865084466374128e-05,0.0012584135146198,Homo sapiens
+R-HSA-9664424,Cell recruitment (pro-inflammatory response),5,54,7.865084466374128e-05,0.0012584135146198,Homo sapiens
+R-HSA-9707564,Cytoprotection by HMOX1,6,91,9.662707442914532e-05,0.0014494061164371,Homo sapiens
+R-HSA-109581,Apoptosis,8,180,0.0001042389580233,0.0015635843703504,Homo sapiens
+R-HSA-9734009,Defective Intrinsic Pathway for Apoptosis,4,33,0.0001520473276805,0.0021286625875283,Homo sapiens
+R-HSA-9841251,Mitochondrial unfolded protein response (UPRmt),4,33,0.0001520473276805,0.0021286625875283,Homo sapiens
+R-HSA-622312,Inflammasomes,4,34,0.0001702899971393,0.0023840599599502,Homo sapiens
+R-HSA-156590,Glutathione conjugation,5,67,0.0002130884337107,0.0027701496382391,Homo sapiens
+R-HSA-111461,Cytochrome c-mediated apoptotic response,3,15,0.0002508614896409,0.003261199365332,Homo sapiens
+R-HSA-189483,Heme degradation,4,38,0.0002593077241785,0.0033710004143217,Homo sapiens
+R-HSA-211981,Xenobiotics,5,72,0.0002959334266339,0.003551201119607,Homo sapiens
+R-HSA-168643,"Nucleotide-binding domain, leucine rich repeat containing receptor (NLR) signaling pathways",5,72,0.0002959334266339,0.003551201119607,Homo sapiens
+R-HSA-9818030,NFE2L2 regulating tumorigenic genes,3,17,0.0003609867123877,0.0043318405486525,Homo sapiens
+R-HSA-5419276,Mitochondrial translation termination,6,121,0.000440541563533,0.0052864987623961,Homo sapiens
+R-HSA-6804754,Regulation of TP53 Expression,2,4,0.0004884514168311,0.0053729655851429,Homo sapiens
+R-HSA-9837092,FASTK family proteins regulate processing and stability of mitochondrial RNAs,3,19,0.0004981876962784,0.0054800646590624,Homo sapiens
+R-HSA-5633008,TP53 Regulates Transcription of Cell Death Genes,5,83,0.000562236343347,0.0061845997768177,Homo sapiens
+R-HSA-6803207,TP53 Regulates Transcription of Caspase Activators and Caspases,3,20,0.0005777199608458,0.0063058579559172,Homo sapiens
+R-HSA-9748784,Drug ADME,8,236,0.0006305857955917,0.0063058579559172,Homo sapiens
+R-HSA-9960519,CASP4-mediated substrate cleavage,2,5,0.0007592560329933,0.0075925603299331,Homo sapiens
+R-HSA-9960525,CASP5-mediated substrate cleavage,2,5,0.0007592560329933,0.0075925603299331,Homo sapiens
+R-HSA-9636249,Inhibition of nitric oxide production,2,5,0.0007592560329933,0.0075925603299331,Homo sapiens
+R-HSA-844456,The NLRP3 inflammasome,3,24,0.0009755526492486,0.0097555264924864,Homo sapiens
+R-HSA-390651,Dopamine receptors,2,6,0.001087674557048,0.0097890710134325,Homo sapiens
+R-HSA-9843745,Adipogenesis,6,147,0.0011994016389941,0.0107946147509471,Homo sapiens
+R-HSA-211859,Biological oxidations,12,543,0.0013434219484518,0.0120907975360664,Homo sapiens
+R-HSA-5368287,Mitochondrial translation,6,155,0.0015662958633344,0.01409666277001,Homo sapiens
+R-HSA-9937008,Mitochondrial mRNA modification,3,29,0.0016723145783432,0.0147258988424905,Homo sapiens
+R-HSA-9836573,Mitochondrial RNA degradation,3,30,0.0018407373553113,0.0147258988424905,Homo sapiens
+R-HSA-8862803,Deregulated CDK5 triggers multiple neurodegenerative pathways in Alzheimer's disease models,3,30,0.0018407373553113,0.0147258988424905,Homo sapiens
+R-HSA-8863678,Neurodegenerative Diseases,3,30,0.0018407373553113,0.0147258988424905,Homo sapiens
+R-HSA-111457,Release of apoptotic factors from the mitochondria,2,8,0.0019137139601969,0.0153097116815752,Homo sapiens
+R-HSA-9614085,FOXO-mediated transcription,5,110,0.001941182944069,0.0155294635525526,Homo sapiens
+R-HSA-6803204,TP53 Regulates Transcription of Genes Involved in Cytochrome C Release,3,33,0.0024081720348912,0.0192653762791303,Homo sapiens
+R-HSA-446652,Interleukin-1 family signaling,6,170,0.0024777145241607,0.0198217161932863,Homo sapiens
+R-HSA-418346,Platelet homeostasis,5,117,0.0025295796054198,0.020236636843359,Homo sapiens
+R-HSA-8950505,Gene and protein expression by JAK-STAT signaling after Interleukin-12 stimulation,4,73,0.0028556046112965,0.0228448368903722,Homo sapiens
+R-HSA-9022707,MECP2 regulates transcription factors,2,10,0.0029593964745023,0.023675171796019,Homo sapiens
+R-HSA-111453,BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members,2,11,0.0035624079156502,0.0249368554095514,Homo sapiens
+R-HSA-189445,Metabolism of porphyrins,4,78,0.0036113083920455,0.0252791587443191,Homo sapiens
+R-HSA-168256,Immune System,37,3040,0.0037575852067216,0.0263030964470515,Homo sapiens
+R-HSA-9749641,Aspirin ADME,4,79,0.0037772204516319,0.0264405431614238,Homo sapiens
+R-HSA-4090294,SUMOylation of intracellular receptors,3,40,0.00412001142744,0.02884007999208,Homo sapiens
+R-HSA-418889,Caspase activation via Dependence Receptors in the absence of ligand,2,12,0.0042177154721112,0.0295240083047787,Homo sapiens
+R-HSA-211897,Cytochrome P450 - arranged by substrate type,6,191,0.0043606207104885,0.0305243449734201,Homo sapiens
+R-HSA-9020591,Interleukin-12 signaling,4,84,0.0046846770000786,0.0327927390005508,Homo sapiens
+R-HSA-111458,Formation of apoptosome,2,13,0.0049244687772955,0.0342047596229793,Homo sapiens
+R-HSA-9627069,Regulation of the apoptosome activity,2,13,0.0049244687772955,0.0342047596229793,Homo sapiens
+R-HSA-6785470,tRNA processing in the mitochondrion,3,45,0.0057007932704965,0.0342047596229793,Homo sapiens
+R-HSA-2559582,Senescence-Associated Secretory Phenotype (SASP),4,90,0.0059543166486372,0.0357258998918232,Homo sapiens
+R-HSA-373076,Class A/1 (Rhodopsin-like receptors),9,415,0.0060300628108725,0.0361803768652355,Homo sapiens
+R-HSA-6806003,Regulation of TP53 Expression and Degradation,3,46,0.0060546613903607,0.0363279683421642,Homo sapiens
+R-HSA-9844594,Transcriptional regulation of brown and beige adipocyte differentiation by EBF2,3,47,0.0064213963081611,0.0385283778489671,Homo sapiens
+R-HSA-9843743,Transcriptional regulation of brown and beige adipocyte differentiation,3,47,0.0064213963081611,0.0385283778489671,Homo sapiens
+R-HSA-8868766,rRNA processing in the mitochondrion,3,47,0.0064213963081611,0.0385283778489671,Homo sapiens
+R-HSA-447115,Interleukin-12 family signaling,4,96,0.0074348034310062,0.0446088205860373,Homo sapiens
+R-HSA-9968734,Differentiation of Circulating Monocytes,3,50,0.0075999382098818,0.0455996292592908,Homo sapiens
+R-HSA-9645723,Diseases of programmed cell death,4,97,0.0077030175810092,0.0460042601883198,Homo sapiens
+R-HSA-9723905,Loss of function of TP53 in cancer due to loss of tetramerization ability,1,1,0.0078951788538503,0.0460042601883198,Homo sapiens
+R-HSA-9723907,Loss of Function of TP53 in Cancer,1,1,0.0078951788538503,0.0460042601883198,Homo sapiens
+R-HSA-375280,Amine ligand-binding receptors,3,52,0.0084519608847932,0.0460042601883198,Homo sapiens
+R-HSA-8986944,Transcriptional Regulation by MECP2,4,100,0.008545669006429,0.0460042601883198,Homo sapiens
+R-HSA-418457,cGMP effects,2,18,0.0092008520376639,0.0460042601883198,Homo sapiens
+R-HSA-9686114,Non-canonical inflammasome activation,2,18,0.0092008520376639,0.0460042601883198,Homo sapiens
+R-HSA-9856872,Malate-aspartate shuttle,2,18,0.0092008520376639,0.0460042601883198,Homo sapiens
+R-HSA-9837999,Mitochondrial protein degradation,4,104,0.0097600371589354,0.0488001857946773,Homo sapiens

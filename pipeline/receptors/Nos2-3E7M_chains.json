@@ -1,0 +1,13 @@
+{
+ "A": {
+  "auth_chain": "A",
+  "desc": "Nitric oxide synthase, inducible",
+  "organism": [
+   "Mus musculus"
+  ],
+  "uniprot": [
+   "P29477"
+  ],
+  "main": true
+ }
+}
