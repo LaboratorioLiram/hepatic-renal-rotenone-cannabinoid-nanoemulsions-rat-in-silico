@@ -41,3 +41,7 @@ Run the scripts in `pipeline/scripts/` in numerical order:
 - Rigid receptors prepared at pH 7.4; search box centred on the co-crystallised ligand with 5 Å of padding and a 30 Å minimum edge.
 - Exhaustiveness 32, 20 modes, three seeds per scoring function.
 - Redocking validation criterion: heavy-atom RMSD of 2 Å or less.
+
+## License
+
+The code is released under the MIT License (see `LICENSE`). Structures, tables and other data files derive from public sources (RCSB PDB, UniProt, ChEMBL, STRING, Reactome, CTD) and remain subject to the terms of those resources.
